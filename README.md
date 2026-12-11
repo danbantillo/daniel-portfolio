@@ -2,7 +2,7 @@
  
 A responsive personal portfolio website built with HTML, CSS and JavaScript for **IT 110: Web Systems and Technologies** (Caraga State University).
  
-**Live site:** [add your Vercel link here]
+**Live site:** https://daniel-portfolio-eight-psi.vercel.app/#about
  
 ## Sections
  
