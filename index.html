@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Daniel.dev - Portfolio</title>
+<meta name="description" content="Portfolio of Daniel, a BSIT student at Caraga State University aiming to become a Full-Stack Developer."/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/style.css"/>
+<script src="js/tailwind.config.js"></script>
+</head>
+<body class="is-loading text-on-surface antialiased overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container">
+
+<div class="bg-grid" aria-hidden="true"></div>
+
+<!-- LOADING SCREEN -->
+<div id="loader" aria-label="Loading">
+    <div class="loader-logo">Daniel<span>.dev</span></div>
+    <div class="loader-bar"><div id="loader-fill"></div></div>
+    <div class="loader-text" id="loader-text">Loading 0%</div>
+</div>
+
+<!-- TopNavBar -->
+<nav id="navbar" aria-label="Main Navigation" class="fixed top-0 w-full z-50 backdrop-blur-xl border-b">
+<div class="flex justify-between items-center max-w-container-max-width mx-auto px-gutter h-16">
+<a class="font-headline-sm text-headline-sm font-bold text-primary tracking-tighter hover:scale-105 transition-transform duration-200 active:scale-95" href="#hero">
+                Daniel.dev
+            </a>
+<div class="hidden lg:flex items-center gap-5 xl:gap-7 text-[14px] xl:text-[15px]">
+<a class="text-white font-bold border-b-2 border-primary-container hover:text-white transition py-1 hover:scale-105 duration-200 nav-link" data-target="hero" href="#hero">Home</a>
+<a class="text-white/70 hover:text-white transition py-1 hover:scale-105 duration-200 nav-link" data-target="about" href="#about">About</a>
+<a class="text-white/70 hover:text-white transition py-1 hover:scale-105 duration-200 nav-link" data-target="education" href="#education">Education</a>
+<a class="text-white/70 hover:text-white transition py-1 hover:scale-105 duration-200 nav-link" data-target="skills" href="#skills">Skills</a>
+<a class="text-white/70 hover:text-white transition py-1 hover:scale-105 duration-200 nav-link" data-target="projects" href="#projects">Projects</a>
+<a class="text-white/70 hover:text-white transition py-1 hover:scale-105 duration-200 nav-link" data-target="experience" href="#experience">Experience</a>
+<a class="text-white/70 hover:text-white transition py-1 hover:scale-105 duration-200 nav-link" data-target="achievements" href="#achievements">Achievements</a>
+<a class="text-white/70 hover:text-white transition py-1 hover:scale-105 duration-200 nav-link" data-target="certificates" href="#certificates">Certificates</a>
+<a class="text-white/70 hover:text-white transition py-1 hover:scale-105 duration-200 nav-link" data-target="contact" href="#contact">Contact</a>
+</div>
+<button id="menu-toggle" type="button" class="lg:hidden flex items-center justify-center w-10 h-10 text-white" aria-label="Toggle menu" aria-controls="mobile-menu" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button>
+</div>
+</nav>
+
+<!-- Mobile / tablet drawer menu -->
+<div id="drawer-overlay" class="drawer-overlay" aria-hidden="true"></div>
+<aside id="mobile-menu" class="drawer" aria-label="Site menu" aria-hidden="true">
+<div class="drawer-header">
+<div class="drawer-top">
+<a class="drawer-logo" href="#hero">Daniel<span>.dev</span></a>
+<button id="drawer-close" type="button" class="drawer-close" aria-label="Close menu"><span class="material-symbols-outlined">close</span></button>
+</div>
+<div class="drawer-avatar"><span>D</span><img class="profile-img" src="images/dan.png" alt=""/></div>
+<p class="drawer-name">Daniel</p>
+<p class="drawer-sub">BSIT Student · Caraga State University</p>
+</div>
+<nav class="drawer-body" aria-label="Mobile navigation">
+<p class="drawer-label">Explore</p>
+<a class="drawer-link" data-target="hero" href="#hero"><span class="material-symbols-outlined" aria-hidden="true">home</span>Home</a>
+<a class="drawer-link" data-target="about" href="#about"><span class="material-symbols-outlined" aria-hidden="true">person</span>About</a>
+<a class="drawer-link" data-target="education" href="#education"><span class="material-symbols-outlined" aria-hidden="true">school</span>Education</a>
+<a class="drawer-link" data-target="skills" href="#skills"><span class="material-symbols-outlined" aria-hidden="true">terminal</span>Skills</a>
+<a class="drawer-link" data-target="projects" href="#projects"><span class="material-symbols-outlined" aria-hidden="true">folder_open</span>Projects</a>
+<hr class="drawer-divider"/>
+<p class="drawer-label">More</p>
+<a class="drawer-link" data-target="experience" href="#experience"><span class="material-symbols-outlined" aria-hidden="true">work</span>Experience</a>
+<a class="drawer-link" data-target="achievements" href="#achievements"><span class="material-symbols-outlined" aria-hidden="true">emoji_events</span>Achievements</a>
+<a class="drawer-link" data-target="certificates" href="#certificates"><span class="material-symbols-outlined" aria-hidden="true">workspace_premium</span>Certificates</a>
+<a class="drawer-link" data-target="contact" href="#contact"><span class="material-symbols-outlined" aria-hidden="true">mail</span>Contact</a>
+</nav>
+<div class="drawer-footer">
+<a class="drawer-btn drawer-btn-primary" href="#projects">View My Work<span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></a>
+<a class="drawer-btn" href="#contact">Contact</a>
+</div>
+</aside>
+
+<main class="relative z-10 flex flex-col items-center">
+<!-- HERO SECTION -->
+<section class="min-h-screen w-full flex flex-col justify-center items-center px-gutter pt-20 max-w-container-max-width mx-auto fade-in-section" id="hero" data-bg="10 22 40" data-accent="66 165 255">
+<div class="flex flex-col-reverse md:flex-row items-center justify-center gap-12 md:gap-16 w-full">
+<div class="text-center md:text-left max-w-2xl">
+<h2 class="font-label-caps text-label-caps text-primary-container mb-4 tracking-widest uppercase">Hi, my name is</h2>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-6">Daniel.</h1>
+<h2 class="font-headline-md text-headline-md text-on-surface-variant mb-6">
+                    IT Student &amp; Full-Stack Developer.
+                </h2>
+<div class="h-8 mb-8 font-body-lg text-body-lg text-secondary-fixed-dim">
+<span class="mr-2">I am a</span>
+<span class="typing-cursor font-semibold" id="typing-text"></span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl mx-auto md:mx-0 mb-10 leading-relaxed">
+                    From curious gamer to aspiring developer. Navigating the complexities of programming to build impactful digital systems.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start items-center">
+<a class="px-8 py-3 bg-primary-container text-on-primary-container font-label-caps text-label-caps rounded font-bold hover:scale-[1.02] transition-transform glow-hover w-full sm:w-auto text-center" href="#projects">
+                        View My Work
+                    </a>
+</div>
+</div>
+<!-- Profile photo: save your image as images/dan.png -->
+<div class="avatar-ring shrink-0">
+<div class="avatar-inner">
+<span class="avatar-fallback">D</span>
+<img id="profile-photo" class="profile-img" src="images/dan.png" alt="Daniel's profile photo"/>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ABOUT & STATS SECTION -->
+<section class="w-full py-section-gap-mobile md:py-section-gap-desktop px-gutter max-w-container-max-width mx-auto fade-in-section" id="about" data-bg="12 26 58" data-accent="90 120 255">
+<div class="flex items-center gap-4 mb-12">
+<h2 class="font-headline-md text-headline-md text-primary">About Me</h2>
+<div class="h-[1px] bg-white/10 flex-grow max-w-xs"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-start">
+<div class="md:col-span-7 font-body-md text-body-md text-on-surface-variant space-y-6">
+<p>
+                        I'm a Bachelor of Science in Information Technology student at Caraga State University. My interest in computers started early, with childhood games and the digital creators I followed. I wanted to know how things worked behind the screen, and that curiosity, along with my brother's path, led me to IT.
+                    </p>
+<p>
+                        Today I'm learning software development, from programming logic to database design, with the goal of becoming a Full-Stack Developer. I want to keep learning by building practical digital applications that are useful to the people who use them.
+                    </p>
+</div>
+<div class="md:col-span-5 grid grid-cols-2 gap-4">
+<div class="glass-card p-6 rounded-lg text-center">
+<span class="block font-display-lg-mobile text-display-lg-mobile text-primary-container mb-2">5</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Projects</span>
+</div>
+<div class="glass-card p-6 rounded-lg text-center">
+<span class="block font-display-lg-mobile text-display-lg-mobile text-primary-container mb-2">4</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Courses</span>
+</div>
+<div class="glass-card p-6 rounded-lg text-center col-span-2">
+<span class="block font-display-lg-mobile text-display-lg-mobile text-primary-container mb-2">6</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Languages Mastered</span>
+</div>
+</div>
+</div>
+</section>
+
+<!-- EDUCATION SECTION -->
+<section class="w-full py-section-gap-mobile md:py-section-gap-desktop px-gutter max-w-container-max-width mx-auto fade-in-section" id="education" data-bg="15 22 57" data-accent="108 115 255">
+<div class="flex items-center gap-4 mb-12">
+<h2 class="font-headline-md text-headline-md text-primary">Education</h2>
+<div class="h-[1px] bg-white/10 flex-grow max-w-xs"></div>
+</div>
+<div class="timeline">
+<article class="timeline-item glass-card p-6 rounded-xl">
+<div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+<span class="material-symbols-outlined text-primary-container text-4xl" aria-hidden="true">menu_book</span>
+<span class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[11px] rounded-full">2011 – 2018</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Doña Teodora Elementary School</h3>
+<p class="font-body-md text-body-md text-on-surface">Elementary Education</p>
+</article>
+<article class="timeline-item glass-card p-6 rounded-xl">
+<div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+<span class="material-symbols-outlined text-primary-container text-4xl" aria-hidden="true">auto_stories</span>
+<span class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[11px] rounded-full">2018 – 2024</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Sumile National High School</h3>
+<p class="font-body-md text-body-md text-on-surface">Secondary Education</p>
+</article>
+<article class="timeline-item glass-card p-6 rounded-xl">
+<div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+<span class="material-symbols-outlined text-primary-container text-4xl" aria-hidden="true">school</span>
+<span class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[11px] rounded-full">August 2024 – Present</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Caraga State University</h3>
+<p class="font-body-md text-body-md text-on-surface">Bachelor of Science in Information Technology (BSIT)</p>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">Butuan City, Philippines</p>
+</article>
+</div>
+</section>
+
+<!-- SKILLS SECTION -->
+<section class="w-full py-section-gap-mobile md:py-section-gap-desktop px-gutter max-w-container-max-width mx-auto fade-in-section" id="skills" data-bg="18 18 56" data-accent="125 110 255">
+<div class="flex items-center gap-4 mb-12">
+<h2 class="font-headline-md text-headline-md text-primary">Technical Toolkit</h2>
+<div class="h-[1px] bg-white/10 flex-grow max-w-xs"></div>
+</div>
+<!-- Marquee: sits inside the section's padded container, so its fade edges line up with the page margins -->
+<div class="marquee mb-12" aria-label="Programming languages">
+<div class="marquee-track" id="marquee-track">
+<div class="marquee-group" id="marquee-group">
+<div class="marquee-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" loading="lazy"/><span>JavaScript</span></div>
+<div class="marquee-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" loading="lazy"/><span>Java</span></div>
+<div class="marquee-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C" loading="lazy"/><span>C</span></div>
+<div class="marquee-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML" loading="lazy"/><span>HTML</span></div>
+<div class="marquee-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS" loading="lazy"/><span>CSS</span></div>
+<div class="marquee-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="SQL" loading="lazy"/><span>SQL</span></div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="glass-card p-8 rounded-xl border-l-4 border-l-primary-container">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container">terminal</span>
+                        Languages
+                    </h3>
+<div class="flex flex-wrap gap-3">
+<span class="px-4 py-2 bg-surface-container-high border border-white/5 rounded-full font-body-md text-body-md text-on-surface hover:border-primary-container/50 transition-colors">JavaScript</span>
+<span class="px-4 py-2 bg-surface-container-high border border-white/5 rounded-full font-body-md text-body-md text-on-surface hover:border-primary-container/50 transition-colors">Java</span>
+<span class="px-4 py-2 bg-surface-container-high border border-white/5 rounded-full font-body-md text-body-md text-on-surface hover:border-primary-container/50 transition-colors">C</span>
+<span class="px-4 py-2 bg-surface-container-high border border-white/5 rounded-full font-body-md text-body-md text-on-surface hover:border-primary-container/50 transition-colors">HTML</span>
+<span class="px-4 py-2 bg-surface-container-high border border-white/5 rounded-full font-body-md text-body-md text-on-surface hover:border-primary-container/50 transition-colors">CSS</span>
+<span class="px-4 py-2 bg-surface-container-high border border-white/5 rounded-full font-body-md text-body-md text-on-surface hover:border-primary-container/50 transition-colors">SQL</span>
+</div>
+</div>
+<div class="glass-card p-8 rounded-xl border-l-4 border-l-secondary-container">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary-container">schema</span>
+                        Databases &amp; Tools
+                    </h3>
+<div class="flex flex-wrap gap-3">
+<span class="px-4 py-2 bg-surface-container-high border border-white/5 rounded-full font-body-md text-body-md text-on-surface hover:border-secondary-container/50 transition-colors">PostgreSQL</span>
+<span class="px-4 py-2 bg-surface-container-high border border-white/5 rounded-full font-body-md text-body-md text-on-surface hover:border-secondary-container/50 transition-colors">Git</span>
+<span class="px-4 py-2 bg-surface-container-high border border-white/5 rounded-full font-body-md text-body-md text-on-surface hover:border-secondary-container/50 transition-colors">VS Code</span>
+<span class="px-4 py-2 bg-surface-container-high border border-white/5 rounded-full font-body-md text-body-md text-on-surface hover:border-secondary-container/50 transition-colors">Node.js</span>
+</div>
+</div>
+<div class="glass-card p-8 rounded-xl border-l-4 border-l-tertiary-fixed md:col-span-2">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary-fixed">psychology</span>
+                        Core Concepts
+                    </h3>
+<div class="flex flex-wrap gap-3">
+<span class="px-4 py-2 bg-surface-container-high border border-white/5 rounded-full font-body-md text-body-md text-on-surface hover:border-tertiary-fixed/50 transition-colors">Data Structures &amp; Algorithms</span>
+<span class="px-4 py-2 bg-surface-container-high border border-white/5 rounded-full font-body-md text-body-md text-on-surface hover:border-tertiary-fixed/50 transition-colors">Object-Oriented Programming</span>
+<span class="px-4 py-2 bg-surface-container-high border border-white/5 rounded-full font-body-md text-body-md text-on-surface hover:border-tertiary-fixed/50 transition-colors">RESTful APIs</span>
+<span class="px-4 py-2 bg-surface-container-high border border-white/5 rounded-full font-body-md text-body-md text-on-surface hover:border-tertiary-fixed/50 transition-colors">Database Design</span>
+</div>
+</div>
+</div>
+</section>
+
+<!-- PROJECTS SECTION -->
+<section class="w-full py-section-gap-mobile md:py-section-gap-desktop px-gutter max-w-container-max-width mx-auto fade-in-section" id="projects" data-bg="22 18 60" data-accent="145 115 255">
+<div class="flex items-center gap-4 mb-12">
+<h2 class="font-headline-md text-headline-md text-primary">Featured Projects</h2>
+<div class="h-[1px] bg-white/10 flex-grow max-w-xs"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Project 1 -->
+<div class="glass-card p-6 rounded-xl flex flex-col h-full col-span-1 md:col-span-2 lg:col-span-2 group">
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-primary-container text-4xl">task</span>
+<span class="px-3 py-1 bg-surface-container-high text-on-surface-variant font-label-caps text-[10px] rounded-full border border-white/5">Completed</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2 group-hover:text-primary-container transition-colors">TaskFlow Sprint Monitoring</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow mb-6">A robust group tracking application designed to streamline agile sprint monitoring. Features comprehensive task assignment, progress visualization, and team collaboration tools.</p>
+<div class="flex flex-wrap gap-2 mt-auto">
+<span class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[11px] rounded-full">Node.js</span>
+<span class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[11px] rounded-full">PostgreSQL</span>
+<span class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[11px] rounded-full">JS</span>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="glass-card p-6 rounded-xl flex flex-col h-full group">
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-primary-container text-4xl">work</span>
+<span class="px-3 py-1 bg-surface-container-high text-on-surface-variant font-label-caps text-[10px] rounded-full border border-white/5">Completed</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2 group-hover:text-primary-container transition-colors">Freelance Job Tracker</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow mb-6">An object-oriented desktop application built to help freelancers manage client projects, track billable hours, and organize invoices efficiently.</p>
+<div class="flex flex-wrap gap-2 mt-auto">
+<span class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[11px] rounded-full">Java</span>
+<span class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[11px] rounded-full">Swing</span>
+<span class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[11px] rounded-full">PostgreSQL</span>
+</div>
+</div>
+<!-- Project 3 -->
+<div class="glass-card p-6 rounded-xl flex flex-col h-full group">
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-primary-container text-4xl">hub</span>
+<span class="px-3 py-1 bg-surface-container-high text-on-surface-variant font-label-caps text-[10px] rounded-full border border-white/5">Completed</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2 group-hover:text-primary-container transition-colors">Social Network System</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow mb-6">A console-based social graph demonstrating complex data structures and algorithms to model user connections and interactions.</p>
+<div class="flex flex-wrap gap-2 mt-auto">
+<span class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[11px] rounded-full">C</span>
+<span class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[11px] rounded-full">DSA</span>
+</div>
+</div>
+<!-- Project 4 -->
+<div class="glass-card p-6 rounded-xl flex flex-col h-full group">
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-primary-container text-4xl">database</span>
+<span class="px-3 py-1 bg-surface-container-high text-on-surface-variant font-label-caps text-[10px] rounded-full border border-white/5">Completed</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2 group-hover:text-primary-container transition-colors">ProfCertDB</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow mb-6">A structured relational database designed to track and manage professional certifications, renewals, and continuing education credits.</p>
+<div class="flex flex-wrap gap-2 mt-auto">
+<span class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[11px] rounded-full">PostgreSQL</span>
+<span class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[11px] rounded-full">SQL</span>
+</div>
+</div>
+<!-- Project 5 -->
+<div class="glass-card p-6 rounded-xl flex flex-col h-full group">
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-secondary-container text-4xl">code</span>
+<span class="px-3 py-1 bg-secondary-container/20 text-secondary-container font-label-caps text-[10px] rounded-full border border-secondary-container/30">In Progress</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2 group-hover:text-secondary-container transition-colors">Personal Portfolio</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow mb-6">The current site you are viewing. Built from scratch to showcase my journey, projects, and technical capabilities.</p>
+<div class="flex flex-wrap gap-2 mt-auto">
+<span class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[11px] rounded-full">HTML</span>
+<span class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[11px] rounded-full">CSS</span>
+<span class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[11px] rounded-full">JS</span>
+</div>
+</div>
+</div>
+</section>
+
+<!-- EXPERIENCE & ACTIVITIES SECTION -->
+<section class="w-full py-section-gap-mobile md:py-section-gap-desktop px-gutter max-w-container-max-width mx-auto fade-in-section" id="experience" data-bg="27 18 64" data-accent="165 120 255">
+<div class="flex items-center gap-4 mb-12">
+<h2 class="font-headline-md text-headline-md text-primary">Experience &amp; Activities</h2>
+<div class="h-[1px] bg-white/10 flex-grow max-w-xs"></div>
+</div>
+<div class="timeline timeline-split">
+<article class="timeline-item glass-card p-6 rounded-xl">
+<div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+<span class="material-symbols-outlined text-primary-container text-4xl" aria-hidden="true">volunteer_activism</span>
+<span class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[11px] rounded-full">Activity</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-1">Red Cross Youth</h3>
+<p class="font-body-lg text-body-lg text-on-surface mb-4">Mobile Blood Donation Event</p>
+<ul class="list-disc pl-5 space-y-2 font-body-md text-body-md text-on-surface-variant">
+<li>Assisted with Excel data encoding and documentation.</li>
+<li>Helped with donor screening during the event.</li>
+<li>Assisted in screening 27 blood donors, with minor errors encountered during the process.</li>
+</ul>
+</article>
+<article class="timeline-item glass-card p-6 rounded-xl">
+<div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+<span class="material-symbols-outlined text-primary-container text-4xl" aria-hidden="true">palette</span>
+<span class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[11px] rounded-full">Design</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Graphic Poster Design</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Experience in designing graphic posters.</p>
+</article>
+</div>
+</section>
+
+<!-- ACHIEVEMENTS SECTION -->
+<section class="w-full py-section-gap-mobile md:py-section-gap-desktop px-gutter max-w-container-max-width mx-auto fade-in-section" id="achievements" data-bg="31 19 65" data-accent="182 119 255">
+<div class="flex items-center gap-4 mb-12">
+<h2 class="font-headline-md text-headline-md text-primary">Achievements</h2>
+<div class="h-[1px] bg-white/10 flex-grow max-w-xs"></div>
+</div>
+<!-- To fill a card: remove "is-placeholder", then replace the description and "To be added" with your entry, e.g.
+     <p class="font-body-md text-body-md text-on-surface mb-1">Title of honor or award</p>
+     <p class="font-label-caps text-label-caps text-outline uppercase mt-auto">Issuer · Year</p> -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<article class="glass-card is-placeholder p-6 rounded-xl flex flex-col">
+<span class="material-symbols-outlined text-primary-container text-4xl mb-4" aria-hidden="true">workspace_premium</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Academic Honors</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Honors and academic distinctions</p>
+<p class="font-label-caps text-label-caps text-outline uppercase mt-auto">To be added</p>
+</article>
+<article class="glass-card is-placeholder p-6 rounded-xl flex flex-col">
+<span class="material-symbols-outlined text-primary-container text-4xl mb-4" aria-hidden="true">flag</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">School Accomplishments</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Relevant school projects and milestones</p>
+<p class="font-label-caps text-label-caps text-outline uppercase mt-auto">To be added</p>
+</article>
+<article class="glass-card is-placeholder p-6 rounded-xl flex flex-col">
+<span class="material-symbols-outlined text-primary-container text-4xl mb-4" aria-hidden="true">emoji_events</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Awards &amp; Recognitions</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Awards and certificates of recognition</p>
+<p class="font-label-caps text-label-caps text-outline uppercase mt-auto">To be added</p>
+</article>
+</div>
+</section>
+
+<!-- CERTIFICATES SECTION -->
+<section class="w-full py-section-gap-mobile md:py-section-gap-desktop px-gutter max-w-container-max-width mx-auto fade-in-section" id="certificates" data-bg="36 19 66" data-accent="198 118 255">
+<div class="flex items-center gap-4 mb-12">
+<h2 class="font-headline-md text-headline-md text-primary">Certificates</h2>
+<div class="h-[1px] bg-white/10 flex-grow max-w-xs"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<a href="images/HTML.jpg" data-title="HTML Certificate" class="cert-card glass-card p-4 rounded-xl flex flex-col group cursor-zoom-in">
+<img class="cert-img mb-4" src="images/HTML.jpg" alt="HTML certificate" loading="lazy"/>
+<div class="flex items-center justify-between px-2 pb-2">
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-tertiary-fixed transition-colors">HTML</h3>
+<span class="material-symbols-outlined text-primary-container">arrow_outward</span>
+</div>
+</a>
+<a href="images/CSS.png" data-title="CSS Certificate" class="cert-card glass-card p-4 rounded-xl flex flex-col group cursor-zoom-in">
+<img class="cert-img mb-4" src="images/CSS.png" alt="CSS certificate" loading="lazy"/>
+<div class="flex items-center justify-between px-2 pb-2">
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-tertiary-fixed transition-colors">CSS</h3>
+<span class="material-symbols-outlined text-primary-container">arrow_outward</span>
+</div>
+</a>
+<a href="images/JS.png" data-title="JavaScript Certificate" class="cert-card glass-card p-4 rounded-xl flex flex-col group cursor-zoom-in">
+<img class="cert-img mb-4" src="images/JS.png" alt="JavaScript certificate" loading="lazy"/>
+<div class="flex items-center justify-between px-2 pb-2">
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-tertiary-fixed transition-colors">JavaScript</h3>
+<span class="material-symbols-outlined text-primary-container">arrow_outward</span>
+</div>
+</a>
+</div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="w-full py-section-gap-mobile md:py-section-gap-desktop px-gutter max-w-container-max-width mx-auto fade-in-section mb-20" id="contact" data-bg="10 24 48" data-accent="70 130 240">
+<div class="max-w-2xl mx-auto text-center glass-card p-8 md:p-12 rounded-2xl">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Get In Touch</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">
+                    Currently looking for new opportunities and collaborations. Whether you have a question or just want to say hi, my inbox is always open.
+                </p>
+<form id="contact-form" class="space-y-6 text-left">
+<div>
+<label class="block font-label-caps text-label-caps text-on-surface-variant mb-2" for="name">Name</label>
+<input class="w-full bg-surface-container-lowest border-0 border-b border-white/20 px-0 py-2 font-body-md text-on-surface focus:ring-0 focus:border-primary-container transition-colors bg-transparent" id="name" placeholder="Daniel Bantillo" type="text"/>
+</div>
+<div>
+<label class="block font-label-caps text-label-caps text-on-surface-variant mb-2" for="email">Email</label>
+<input class="w-full bg-surface-container-lowest border-0 border-b border-white/20 px-0 py-2 font-body-md text-on-surface focus:ring-0 focus:border-primary-container transition-colors bg-transparent" id="email" placeholder="danbantillo06gmail.com" type="email"/>
+</div>
+<div>
+<label class="block font-label-caps text-label-caps text-on-surface-variant mb-2" for="message">Message</label>
+<textarea class="w-full bg-surface-container-lowest border-0 border-b border-white/20 px-0 py-2 font-body-md text-on-surface focus:ring-0 focus:border-primary-container transition-colors bg-transparent resize-none" id="message" placeholder="Hello..." rows="4"></textarea>
+</div>
+<button class="w-full py-3 bg-transparent border border-primary-container text-primary-container font-label-caps text-label-caps rounded hover:bg-primary-container/10 transition-colors mt-4" type="submit">
+                        Send Message
+                    </button>
+</form>
+</div>
+</section>
+</main>
+
+<!-- Certificate lightbox -->
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Certificate viewer">
+<button id="lb-close" class="lb-btn lb-ui" aria-label="Close"><span class="material-symbols-outlined">close</span></button>
+<button id="lb-prev" class="lb-btn lb-ui" aria-label="Previous certificate"><span class="material-symbols-outlined">chevron_left</span></button>
+<button id="lb-next" class="lb-btn lb-ui" aria-label="Next certificate"><span class="material-symbols-outlined">chevron_right</span></button>
+<figure class="lb-figure">
+<img id="lb-img" alt=""/>
+<figcaption class="lb-ui text-center">
+<div id="lb-title" class="font-headline-sm text-headline-sm text-primary"></div>
+<div id="lb-count" class="font-label-caps text-label-caps text-on-surface-variant mt-1"></div>
+</figcaption>
+</figure>
+</div>
+
+<!-- Footer -->
+<footer class="w-full py-12 bg-surface-container-lowest border-t border-white/5 relative z-10">
+<div class="flex flex-col md:flex-row justify-between items-center max-w-container-max-width mx-auto px-gutter gap-6">
+<a class="font-headline-sm text-headline-sm font-bold text-primary" href="#hero">
+                Daniel.dev
+            </a>
+<div class="flex gap-6 font-label-caps text-label-caps">
+<a class="text-on-surface-variant hover:text-secondary transition-colors hover:opacity-80" href="#">GitHub</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors hover:opacity-80" href="#">Gmail</a>
+</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant">
+                © 2026       Daniel. All rights reserved.
+            </div>
+</div>
+</footer>
+
+<script src="js/script.js"></script>
+</body></html>
