@@ -76,7 +76,7 @@ function buildMarquee() {
     track.appendChild(copy);
 }
 
-// ---------- Section fade + color transition ----------
+// ---------- Section fade ----------
 const fadeSections = document.querySelectorAll('.fade-in-section');
 const fadeObserver = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
@@ -84,45 +84,11 @@ const fadeObserver = new IntersectionObserver((entries) => {
     });
 }, { threshold: 0.15 });
 
-const colorSections = document.querySelectorAll('[data-bg]');
-const parseRGB = str => str.trim().split(/\s+/).map(Number);
-const rootEl = document.documentElement;
-let curBg = parseRGB('10 22 40'), curAccent = parseRGB('66 165 255');
-let tgtBg = curBg.slice(), tgtAccent = curAccent.slice();
-let colorRaf = null;
-
-function writeColors() {
-    rootEl.style.setProperty('--page-bg', curBg.map(Math.round).join(' '));
-    rootEl.style.setProperty('--accent', curAccent.map(Math.round).join(' '));
-}
-
-function stepColors() {
-    let moving = false;
-    for (let i = 0; i < 3; i++) {
-        curBg[i] += (tgtBg[i] - curBg[i]) * 0.08;
-        curAccent[i] += (tgtAccent[i] - curAccent[i]) * 0.08;
-        if (Math.abs(tgtBg[i] - curBg[i]) > 0.5 || Math.abs(tgtAccent[i] - curAccent[i]) > 0.5) moving = true;
-    }
-    if (!moving) { curBg = tgtBg.slice(); curAccent = tgtAccent.slice(); }
-    writeColors();
-    colorRaf = moving ? requestAnimationFrame(stepColors) : null;
-}
-
-const colorObserver = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            tgtBg = parseRGB(entry.target.dataset.bg);
-            tgtAccent = parseRGB(entry.target.dataset.accent);
-            if (!colorRaf) colorRaf = requestAnimationFrame(stepColors);
-        }
-    });
-}, { rootMargin: '-45% 0px -45% 0px', threshold: 0 });
-
 // ---------- Active nav link ----------
 const sections = document.querySelectorAll('section');
 const navLinks = document.querySelectorAll('.nav-link');
 const drawerLinks = document.querySelectorAll('.drawer-link');
-const activeClasses = ['text-white', 'font-bold', 'border-b-2', 'border-primary-container'];
+const activeClasses = ['text-primary-container', 'font-bold', 'border-b-2', 'border-primary-container'];
 const idleClasses = ['text-white/70'];
 
 function updateNav() {
@@ -287,7 +253,6 @@ document.addEventListener('DOMContentLoaded', () => {
     document.getElementById('contact-form').addEventListener('submit', e => e.preventDefault());
     buildMarquee();
     fadeSections.forEach(s => fadeObserver.observe(s));
-    colorSections.forEach(s => colorObserver.observe(s));
     updateNav();
     requestAnimationFrame(updateLoader);
 

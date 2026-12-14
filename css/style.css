@@ -51,7 +51,7 @@ body.is-loading { overflow: hidden; }
 
 .glow-hover:hover { box-shadow: 0 0 20px rgb(var(--accent) / .25); }
 
-/* Navbar: tinted from the current section palette */
+/* Navbar: consistently tinted with the page accent */
 #navbar {
     background-color: color-mix(in srgb, color-mix(in srgb, rgb(var(--page-bg)) 78%, rgb(var(--accent)) 22%) 88%, transparent);
     border-bottom: 1px solid rgb(var(--accent) / .35);
@@ -73,7 +73,7 @@ body.is-loading { overflow: hidden; }
 .loader-logo span { color: rgb(var(--accent)); }
 .loader-bar { width: 220px; height: 3px; background: rgba(255,255,255,0.1); border-radius: 9999px; overflow: hidden; margin-top: 24px; }
 .loader-bar > div { height: 100%; width: 0%; background: linear-gradient(90deg, rgb(var(--accent)), rgb(var(--accent) / .5)); transition: width 0.2s ease-out; }
-.loader-text { margin-top: 14px; font-size: 12px; letter-spacing: 0.2em; color: #85948e; text-transform: uppercase; }
+.loader-text { margin-top: 14px; font-size: 12px; letter-spacing: 0.2em; color: #B4C2D6; text-transform: uppercase; }
 @keyframes loaderPulse { 50% { opacity: 0.55; transform: scale(0.98); } }
 
 /* Profile photo */
@@ -156,7 +156,7 @@ body.is-loading { overflow: hidden; }
 .marquee-group { display: flex; flex-shrink: 0; }
 .marquee-item {
     width: 120px; flex-shrink: 0; display: flex; flex-direction: column; align-items: center; gap: 10px;
-    color: #bacac3; font-size: 13px; letter-spacing: 0.05em;
+    color: #B4C2D6; font-size: 13px; letter-spacing: 0.05em;
 }
 .marquee-item img { width: 48px; height: 48px; filter: grayscale(0.4); opacity: 0.9; transition: all 0.3s ease; }
 .marquee-item:hover img { filter: none; opacity: 1; transform: scale(1.15); }
@@ -216,12 +216,12 @@ body.is-loading { overflow: hidden; }
 .drawer-label { font-size: 13px; font-weight: 500; color: #b4c2d6; padding: 8px 14px 6px; }
 .drawer-link {
     display: flex; align-items: center; gap: 14px; padding: 11px 14px; border-radius: 9999px;
-    font-size: 15px; color: #e1e8f2; border: 1px solid transparent;
+    font-size: 15px; color: #B4C2D6; border: 1px solid transparent;
     transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
 }
 .drawer-link .material-symbols-outlined { font-size: 22px; opacity: 0.85; }
 .drawer-link:hover { background: rgb(var(--accent) / .1); }
-.drawer-link.is-active { background: rgb(var(--accent) / .2); border-color: rgb(var(--accent) / .45); color: #fff; font-weight: 600; }
+.drawer-link.is-active { background: rgb(var(--accent) / .2); border-color: rgb(var(--accent) / .45); color: rgb(var(--accent)); font-weight: 600; }
 .drawer-link.is-active .material-symbols-outlined { opacity: 1; color: rgb(var(--accent)); }
 .drawer-divider { border: 0; border-top: 1px solid rgba(255, 255, 255, 0.08); margin: 12px 4px; }
 

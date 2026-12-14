@@ -18,7 +18,7 @@
 </head>
 
 <body
-    class="is-loading text-on-surface antialiased overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container">
+    class="is-loading text-on-surface-variant antialiased overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container">
 
     <div class="bg-grid" aria-hidden="true"></div>
 
@@ -39,23 +39,23 @@
                 Daniel.dev
             </a>
             <div class="hidden lg:flex items-center gap-5 xl:gap-7 text-[14px] xl:text-[15px]">
-                <a class="text-white font-bold border-b-2 border-primary-container hover:text-white transition py-1 hover:scale-105 duration-200 nav-link"
+                <a class="text-primary-container font-bold border-b-2 border-primary-container hover:text-primary-container transition py-1 hover:scale-105 duration-200 nav-link"
                     data-target="hero" href="#hero">Home</a>
-                <a class="text-white/70 hover:text-white transition py-1 hover:scale-105 duration-200 nav-link"
+                <a class="text-white/70 hover:text-primary-container transition py-1 hover:scale-105 duration-200 nav-link"
                     data-target="about" href="#about">About</a>
-                <a class="text-white/70 hover:text-white transition py-1 hover:scale-105 duration-200 nav-link"
+                <a class="text-white/70 hover:text-primary-container transition py-1 hover:scale-105 duration-200 nav-link"
                     data-target="education" href="#education">Education</a>
-                <a class="text-white/70 hover:text-white transition py-1 hover:scale-105 duration-200 nav-link"
+                <a class="text-white/70 hover:text-primary-container transition py-1 hover:scale-105 duration-200 nav-link"
                     data-target="skills" href="#skills">Skills</a>
-                <a class="text-white/70 hover:text-white transition py-1 hover:scale-105 duration-200 nav-link"
+                <a class="text-white/70 hover:text-primary-container transition py-1 hover:scale-105 duration-200 nav-link"
                     data-target="projects" href="#projects">Projects</a>
-                <a class="text-white/70 hover:text-white transition py-1 hover:scale-105 duration-200 nav-link"
+                <a class="text-white/70 hover:text-primary-container transition py-1 hover:scale-105 duration-200 nav-link"
                     data-target="experience" href="#experience">Experience</a>
-                <a class="text-white/70 hover:text-white transition py-1 hover:scale-105 duration-200 nav-link"
+                <a class="text-white/70 hover:text-primary-container transition py-1 hover:scale-105 duration-200 nav-link"
                     data-target="achievements" href="#achievements">Achievements</a>
-                <a class="text-white/70 hover:text-white transition py-1 hover:scale-105 duration-200 nav-link"
+                <a class="text-white/70 hover:text-primary-container transition py-1 hover:scale-105 duration-200 nav-link"
                     data-target="certificates" href="#certificates">Certificates</a>
-                <a class="text-white/70 hover:text-white transition py-1 hover:scale-105 duration-200 nav-link"
+                <a class="text-white/70 hover:text-primary-container transition py-1 hover:scale-105 duration-200 nav-link"
                     data-target="contact" href="#contact">Contact</a>
             </div>
             <button id="menu-toggle" type="button"
@@ -112,18 +112,18 @@
         <!-- HERO SECTION -->
         <section
             class="min-h-screen w-full flex flex-col justify-center items-center px-gutter pt-20 max-w-container-max-width mx-auto fade-in-section"
-            id="hero" data-bg="10 22 40" data-accent="66 165 255">
+            id="hero">
             <div class="flex flex-col-reverse md:flex-row items-center justify-center gap-12 md:gap-16 w-full">
                 <div class="text-center md:text-left max-w-2xl">
-                    <h2 class="font-label-caps text-label-caps text-primary-container mb-4 tracking-widest uppercase">
+                    <h2 class="font-label-caps text-label-caps text-primary mb-4 tracking-widest uppercase">
                         Hi, my name is</h2>
                     <h1
                         class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-6">
                         Daniel.</h1>
-                    <h2 class="font-headline-md text-headline-md text-on-surface-variant mb-6">
+                    <h2 class="font-headline-md text-headline-md text-primary mb-6">
                         IT Student &amp; Full-Stack Developer.
                     </h2>
-                    <div class="h-8 mb-8 font-body-lg text-body-lg text-secondary-fixed-dim">
+                    <div class="h-8 mb-8 font-body-lg text-body-lg text-primary-container">
                         <span class="mr-2">I am a</span>
                         <span class="typing-cursor font-semibold" id="typing-text"></span>
                     </div>
@@ -152,7 +152,7 @@
         <!-- ABOUT & STATS SECTION -->
         <section
             class="w-full py-section-gap-mobile md:py-section-gap-desktop px-gutter max-w-container-max-width mx-auto fade-in-section"
-            id="about" data-bg="12 26 58" data-accent="90 120 255">
+            id="about">
             <div class="flex items-center gap-4 mb-12">
                 <h2 class="font-headline-md text-headline-md text-primary">About Me</h2>
                 <div class="h-[1px] bg-white/10 flex-grow max-w-xs"></div>
@@ -195,7 +195,7 @@
         <!-- EDUCATION SECTION -->
         <section
             class="w-full py-section-gap-mobile md:py-section-gap-desktop px-gutter max-w-container-max-width mx-auto fade-in-section"
-            id="education" data-bg="15 22 57" data-accent="108 115 255">
+            id="education">
             <div class="flex items-center gap-4 mb-12">
                 <h2 class="font-headline-md text-headline-md text-primary">Education</h2>
                 <div class="h-[1px] bg-white/10 flex-grow max-w-xs"></div>
@@ -210,7 +210,7 @@
                             – 2018</span>
                     </div>
                     <h3 class="font-headline-sm text-headline-sm text-primary mb-2">Doña Teodora Elementary School</h3>
-                    <p class="font-body-md text-body-md text-on-surface">Elementary Education</p>
+                    <p class="font-body-md text-body-md text-on-surface-variant">Elementary Education</p>
                 </article>
                 <article class="timeline-item glass-card p-6 rounded-xl">
                     <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
@@ -221,7 +221,7 @@
                             – 2024</span>
                     </div>
                     <h3 class="font-headline-sm text-headline-sm text-primary mb-2">Sumile National High School</h3>
-                    <p class="font-body-md text-body-md text-on-surface">Secondary Education</p>
+                    <p class="font-body-md text-body-md text-on-surface-variant">Secondary Education</p>
                 </article>
                 <article class="timeline-item glass-card p-6 rounded-xl">
                     <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
@@ -232,7 +232,7 @@
                             2024 – Present</span>
                     </div>
                     <h3 class="font-headline-sm text-headline-sm text-primary mb-2">Caraga State University</h3>
-                    <p class="font-body-md text-body-md text-on-surface">Bachelor of Science in Information Technology
+                    <p class="font-body-md text-body-md text-on-surface-variant">Bachelor of Science in Information Technology
                         (BSIT)</p>
                     <p class="font-body-md text-body-md text-on-surface-variant mt-2">Butuan City, Philippines</p>
                 </article>
@@ -242,7 +242,7 @@
         <!-- SKILLS SECTION -->
         <section
             class="w-full py-section-gap-mobile md:py-section-gap-desktop px-gutter max-w-container-max-width mx-auto fade-in-section"
-            id="skills" data-bg="18 18 56" data-accent="125 110 255">
+            id="skills">
             <div class="flex items-center gap-4 mb-12">
                 <h2 class="font-headline-md text-headline-md text-primary">Technical Toolkit</h2>
                 <div class="h-[1px] bg-white/10 flex-grow max-w-xs"></div>
@@ -280,53 +280,53 @@
                     </h3>
                     <div class="flex flex-wrap gap-3">
                         <span
-                            class="px-4 py-2 bg-surface-container-high border border-white/5 rounded-full font-body-md text-body-md text-on-surface hover:border-primary-container/50 transition-colors">JavaScript</span>
+                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50 transition-colors">JavaScript</span>
                         <span
-                            class="px-4 py-2 bg-surface-container-high border border-white/5 rounded-full font-body-md text-body-md text-on-surface hover:border-primary-container/50 transition-colors">Java</span>
+                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50 transition-colors">Java</span>
                         <span
-                            class="px-4 py-2 bg-surface-container-high border border-white/5 rounded-full font-body-md text-body-md text-on-surface hover:border-primary-container/50 transition-colors">C</span>
+                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50 transition-colors">C</span>
                         <span
-                            class="px-4 py-2 bg-surface-container-high border border-white/5 rounded-full font-body-md text-body-md text-on-surface hover:border-primary-container/50 transition-colors">HTML</span>
+                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50 transition-colors">HTML</span>
                         <span
-                            class="px-4 py-2 bg-surface-container-high border border-white/5 rounded-full font-body-md text-body-md text-on-surface hover:border-primary-container/50 transition-colors">CSS</span>
+                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50 transition-colors">CSS</span>
                         <span
-                            class="px-4 py-2 bg-surface-container-high border border-white/5 rounded-full font-body-md text-body-md text-on-surface hover:border-primary-container/50 transition-colors">SQL</span>
+                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50 transition-colors">SQL</span>
                     </div>
                 </div>
-                <div class="glass-card p-8 rounded-xl border-l-4 border-l-secondary-container">
+                <div class="glass-card p-8 rounded-xl border-l-4 border-l-primary-container">
                     <h3 class="font-headline-sm text-headline-sm text-primary mb-6 flex items-center gap-2">
-                        <span class="material-symbols-outlined text-secondary-container">schema</span>
+                        <span class="material-symbols-outlined text-primary-container">schema</span>
                         Databases &amp; Tools
                     </h3>
                     <div class="flex flex-wrap gap-3">
                         <span
-                            class="px-4 py-2 bg-surface-container-high border border-white/5 rounded-full font-body-md text-body-md text-on-surface hover:border-secondary-container/50 transition-colors">PostgreSQL</span>
+                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50 transition-colors">PostgreSQL</span>
                         <span
-                            class="px-4 py-2 bg-surface-container-high border border-white/5 rounded-full font-body-md text-body-md text-on-surface hover:border-secondary-container/50 transition-colors">Git</span>
+                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50 transition-colors">Git</span>
                         <span
-                            class="px-4 py-2 bg-surface-container-high border border-white/5 rounded-full font-body-md text-body-md text-on-surface hover:border-secondary-container/50 transition-colors">VS
+                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50 transition-colors">VS
                             Code</span>
                         <span
-                            class="px-4 py-2 bg-surface-container-high border border-white/5 rounded-full font-body-md text-body-md text-on-surface hover:border-secondary-container/50 transition-colors">Node.js</span>
+                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50 transition-colors">Node.js</span>
                     </div>
                 </div>
-                <div class="glass-card p-8 rounded-xl border-l-4 border-l-tertiary-fixed md:col-span-2">
+                <div class="glass-card p-8 rounded-xl border-l-4 border-l-primary-container md:col-span-2">
                     <h3 class="font-headline-sm text-headline-sm text-primary mb-6 flex items-center gap-2">
-                        <span class="material-symbols-outlined text-tertiary-fixed">psychology</span>
+                        <span class="material-symbols-outlined text-primary-container">psychology</span>
                         Core Concepts
                     </h3>
                     <div class="flex flex-wrap gap-3">
                         <span
-                            class="px-4 py-2 bg-surface-container-high border border-white/5 rounded-full font-body-md text-body-md text-on-surface hover:border-tertiary-fixed/50 transition-colors">Data
+                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50 transition-colors">Data
                             Structures &amp; Algorithms</span>
                         <span
-                            class="px-4 py-2 bg-surface-container-high border border-white/5 rounded-full font-body-md text-body-md text-on-surface hover:border-tertiary-fixed/50 transition-colors">Object-Oriented
+                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50 transition-colors">Object-Oriented
                             Programming</span>
                         <span
-                            class="px-4 py-2 bg-surface-container-high border border-white/5 rounded-full font-body-md text-body-md text-on-surface hover:border-tertiary-fixed/50 transition-colors">RESTful
+                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50 transition-colors">RESTful
                             APIs</span>
                         <span
-                            class="px-4 py-2 bg-surface-container-high border border-white/5 rounded-full font-body-md text-body-md text-on-surface hover:border-tertiary-fixed/50 transition-colors">Database
+                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50 transition-colors">Database
                             Design</span>
                     </div>
                 </div>
@@ -336,7 +336,7 @@
         <!-- PROJECTS SECTION -->
         <section
             class="w-full py-section-gap-mobile md:py-section-gap-desktop px-gutter max-w-container-max-width mx-auto fade-in-section"
-            id="projects" data-bg="22 18 60" data-accent="145 115 255">
+            id="projects">
             <div class="flex items-center gap-4 mb-12">
                 <h2 class="font-headline-md text-headline-md text-primary">Featured Projects</h2>
                 <div class="h-[1px] bg-white/10 flex-grow max-w-xs"></div>
@@ -348,7 +348,7 @@
                     <div class="flex justify-between items-start mb-4">
                         <span class="material-symbols-outlined text-primary-container text-4xl">task</span>
                         <span
-                            class="px-3 py-1 bg-surface-container-high text-on-surface-variant font-label-caps text-[10px] rounded-full border border-white/5">Completed</span>
+                            class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[10px] rounded-full border border-primary-container/20">Completed</span>
                     </div>
                     <h3
                         class="font-headline-sm text-headline-sm text-primary mb-2 group-hover:text-primary-container transition-colors">
@@ -370,7 +370,7 @@
                     <div class="flex justify-between items-start mb-4">
                         <span class="material-symbols-outlined text-primary-container text-4xl">work</span>
                         <span
-                            class="px-3 py-1 bg-surface-container-high text-on-surface-variant font-label-caps text-[10px] rounded-full border border-white/5">Completed</span>
+                            class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[10px] rounded-full border border-primary-container/20">Completed</span>
                     </div>
                     <h3
                         class="font-headline-sm text-headline-sm text-primary mb-2 group-hover:text-primary-container transition-colors">
@@ -392,7 +392,7 @@
                     <div class="flex justify-between items-start mb-4">
                         <span class="material-symbols-outlined text-primary-container text-4xl">hub</span>
                         <span
-                            class="px-3 py-1 bg-surface-container-high text-on-surface-variant font-label-caps text-[10px] rounded-full border border-white/5">Completed</span>
+                            class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[10px] rounded-full border border-primary-container/20">Completed</span>
                     </div>
                     <h3
                         class="font-headline-sm text-headline-sm text-primary mb-2 group-hover:text-primary-container transition-colors">
@@ -412,7 +412,7 @@
                     <div class="flex justify-between items-start mb-4">
                         <span class="material-symbols-outlined text-primary-container text-4xl">database</span>
                         <span
-                            class="px-3 py-1 bg-surface-container-high text-on-surface-variant font-label-caps text-[10px] rounded-full border border-white/5">Completed</span>
+                            class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[10px] rounded-full border border-primary-container/20">Completed</span>
                     </div>
                     <h3
                         class="font-headline-sm text-headline-sm text-primary mb-2 group-hover:text-primary-container transition-colors">
@@ -430,13 +430,13 @@
                 <!-- Project 5 -->
                 <div class="glass-card p-6 rounded-xl flex flex-col h-full group">
                     <div class="flex justify-between items-start mb-4">
-                        <span class="material-symbols-outlined text-secondary-container text-4xl">code</span>
+                        <span class="material-symbols-outlined text-primary-container text-4xl">code</span>
                         <span
-                            class="px-3 py-1 bg-secondary-container/20 text-secondary-container font-label-caps text-[10px] rounded-full border border-secondary-container/30">In
+                            class="px-3 py-1 bg-primary-container/20 text-primary-container font-label-caps text-[10px] rounded-full border border-primary-container/30">In
                             Progress</span>
                     </div>
                     <h3
-                        class="font-headline-sm text-headline-sm text-primary mb-2 group-hover:text-secondary-container transition-colors">
+                        class="font-headline-sm text-headline-sm text-primary mb-2 group-hover:text-primary-container transition-colors">
                         Personal Portfolio</h3>
                     <p class="font-body-md text-body-md text-on-surface-variant flex-grow mb-6">The current site you are
                         viewing. Built from scratch to showcase my journey, projects, and technical capabilities.</p>
@@ -455,7 +455,7 @@
         <!-- EXPERIENCE & ACTIVITIES SECTION -->
         <section
             class="w-full py-section-gap-mobile md:py-section-gap-desktop px-gutter max-w-container-max-width mx-auto fade-in-section"
-            id="experience" data-bg="27 18 64" data-accent="165 120 255">
+            id="experience">
             <div class="flex items-center gap-4 mb-12">
                 <h2 class="font-headline-md text-headline-md text-primary">Experience &amp; Activities</h2>
                 <div class="h-[1px] bg-white/10 flex-grow max-w-xs"></div>
@@ -469,7 +469,7 @@
                             class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[11px] rounded-full">Activity</span>
                     </div>
                     <h3 class="font-headline-sm text-headline-sm text-primary mb-1">Red Cross Youth</h3>
-                    <p class="font-body-lg text-body-lg text-on-surface mb-4">Mobile Blood Donation Event</p>
+                    <p class="font-body-lg text-body-lg text-on-surface-variant mb-4">Mobile Blood Donation Event</p>
                     <ul class="list-disc pl-5 space-y-2 font-body-md text-body-md text-on-surface-variant">
                         <li>Assisted with Excel data encoding and documentation.</li>
                         <li>Helped with donor screening during the event.</li>
@@ -494,13 +494,13 @@
         <!-- ACHIEVEMENTS SECTION -->
         <section
             class="w-full py-section-gap-mobile md:py-section-gap-desktop px-gutter max-w-container-max-width mx-auto fade-in-section"
-            id="achievements" data-bg="31 19 65" data-accent="182 119 255">
+            id="achievements">
             <div class="flex items-center gap-4 mb-12">
                 <h2 class="font-headline-md text-headline-md text-primary">Achievements</h2>
                 <div class="h-[1px] bg-white/10 flex-grow max-w-xs"></div>
             </div>
             <!-- To fill a card: remove "is-placeholder", then replace the description and "To be added" with your entry, e.g.
-     <p class="font-body-md text-body-md text-on-surface mb-1">Title of honor or award</p>
+                    <p class="font-body-md text-body-md text-on-surface-variant mb-1">Title of honor or award</p>
      <p class="font-label-caps text-label-caps text-outline uppercase mt-auto">Issuer · Year</p> -->
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
                 <article class="glass-card is-placeholder p-6 rounded-xl flex flex-col">
@@ -533,7 +533,7 @@
         <!-- CERTIFICATES SECTION -->
         <section
             class="w-full py-section-gap-mobile md:py-section-gap-desktop px-gutter max-w-container-max-width mx-auto fade-in-section"
-            id="certificates" data-bg="36 19 66" data-accent="198 118 255">
+            id="certificates">
             <div class="flex items-center gap-4 mb-12">
                 <h2 class="font-headline-md text-headline-md text-primary">Certificates</h2>
                 <div class="h-[1px] bg-white/10 flex-grow max-w-xs"></div>
@@ -544,7 +544,7 @@
                     <img class="cert-img mb-4" src="images/HTML.jpg" alt="HTML certificate" loading="lazy" />
                     <div class="flex items-center justify-between px-2 pb-2">
                         <h3
-                            class="font-headline-sm text-headline-sm text-primary group-hover:text-tertiary-fixed transition-colors">
+                            class="font-headline-sm text-headline-sm text-primary group-hover:text-primary-container transition-colors">
                             HTML</h3>
                         <span class="material-symbols-outlined text-primary-container">arrow_outward</span>
                     </div>
@@ -554,7 +554,7 @@
                     <img class="cert-img mb-4" src="images/CSS.png" alt="CSS certificate" loading="lazy" />
                     <div class="flex items-center justify-between px-2 pb-2">
                         <h3
-                            class="font-headline-sm text-headline-sm text-primary group-hover:text-tertiary-fixed transition-colors">
+                            class="font-headline-sm text-headline-sm text-primary group-hover:text-primary-container transition-colors">
                             CSS</h3>
                         <span class="material-symbols-outlined text-primary-container">arrow_outward</span>
                     </div>
@@ -564,7 +564,7 @@
                     <img class="cert-img mb-4" src="images/JS.png" alt="JavaScript certificate" loading="lazy" />
                     <div class="flex items-center justify-between px-2 pb-2">
                         <h3
-                            class="font-headline-sm text-headline-sm text-primary group-hover:text-tertiary-fixed transition-colors">
+                            class="font-headline-sm text-headline-sm text-primary group-hover:text-primary-container transition-colors">
                             JavaScript</h3>
                         <span class="material-symbols-outlined text-primary-container">arrow_outward</span>
                     </div>
@@ -575,7 +575,7 @@
         <!-- CONTACT SECTION -->
         <section
             class="w-full py-section-gap-mobile md:py-section-gap-desktop px-gutter max-w-container-max-width mx-auto fade-in-section mb-20"
-            id="contact" data-bg="10 24 48" data-accent="70 130 240">
+            id="contact">
             <div class="max-w-2xl mx-auto text-center glass-card p-8 md:p-12 rounded-2xl">
                 <h2 class="font-headline-md text-headline-md text-primary mb-4">Get In Touch</h2>
                 <p class="font-body-md text-body-md text-on-surface-variant mb-8">
@@ -587,21 +587,21 @@
                         <label class="block font-label-caps text-label-caps text-on-surface-variant mb-2"
                             for="name">Name</label>
                         <input
-                            class="w-full bg-surface-container-lowest border-0 border-b border-white/20 px-0 py-2 font-body-md text-on-surface focus:ring-0 focus:border-primary-container transition-colors bg-transparent"
+                            class="w-full bg-surface-container-lowest border-0 border-b border-white/20 px-0 py-2 font-body-md text-on-surface-variant focus:ring-0 focus:border-primary-container transition-colors bg-transparent"
                             id="name" placeholder="Daniel Bantillo" type="text" />
                     </div>
                     <div>
                         <label class="block font-label-caps text-label-caps text-on-surface-variant mb-2"
                             for="email">Email</label>
                         <input
-                            class="w-full bg-surface-container-lowest border-0 border-b border-white/20 px-0 py-2 font-body-md text-on-surface focus:ring-0 focus:border-primary-container transition-colors bg-transparent"
-                            id="email" placeholder="danbantillo06gmail.com" type="email" />
+                            class="w-full bg-surface-container-lowest border-0 border-b border-white/20 px-0 py-2 font-body-md text-on-surface-variant focus:ring-0 focus:border-primary-container transition-colors bg-transparent"
+                            id="email" placeholder="danbantillo06@gmail.com" type="email" />
                     </div>
                     <div>
                         <label class="block font-label-caps text-label-caps text-on-surface-variant mb-2"
                             for="message">Message</label>
                         <textarea
-                            class="w-full bg-surface-container-lowest border-0 border-b border-white/20 px-0 py-2 font-body-md text-on-surface focus:ring-0 focus:border-primary-container transition-colors bg-transparent resize-none"
+                            class="w-full bg-surface-container-lowest border-0 border-b border-white/20 px-0 py-2 font-body-md text-on-surface-variant focus:ring-0 focus:border-primary-container transition-colors bg-transparent resize-none"
                             id="message" placeholder="Hello..." rows="4"></textarea>
                     </div>
                     <button
@@ -639,9 +639,9 @@
                 Daniel.dev
             </a>
             <div class="flex gap-6 font-label-caps text-label-caps">
-                <a class="text-on-surface-variant hover:text-secondary transition-colors hover:opacity-80"
+                <a class="text-on-surface-variant hover:text-primary-container transition-colors hover:opacity-80"
                     href="https://github.com/danbantillo/daniel-portfolio.git">GitHub</a>
-                <a class="text-on-surface-variant hover:text-secondary transition-colors hover:opacity-80"
+                <a class="text-on-surface-variant hover:text-primary-container transition-colors hover:opacity-80"
                     href="https://mail.google.com/mail/u/0/#inbox">Gmail</a>
             </div>
             <div class="font-label-caps text-label-caps text-on-surface-variant">

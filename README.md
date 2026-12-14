@@ -12,7 +12,7 @@ Home · About · Education · Skills · Projects · Experience & Activities · A
  
 - Responsive layout for phone, tablet and desktop; below 1024 px the nav becomes a slide-in drawer menu with a highlighted current page
 - Loading screen and typing animation in the hero section
-- Page background and accent colors that change smoothly from section to section
+- Consistent navy background and blue accent theme throughout the page
 - Active navigation link that follows the section you are viewing
 - Auto-scrolling skills marquee
 - Certificate viewer (lightbox) with keyboard and button navigation
@@ -25,7 +25,7 @@ Home · About · Education · Skills · Projects · Experience & Activities · A
 | HTML5 | Page structure (`nav`, `main`, `section`, `article`, `footer`) |
 | CSS3 | Custom components, animations, Grid and Flexbox layouts |
 | Tailwind CSS (CDN) | Utility classes for spacing, typography and breakpoints |
-| JavaScript (vanilla) | Loader, typing effect, section transitions, menu, lightbox |
+| JavaScript (vanilla) | Loader, typing effect, section reveal, menu, lightbox |
 | Google Fonts / Material Symbols | Geist font and icons |
 | Devicon (CDN) | Language logos in the skills marquee |
 | Git, GitHub, Vercel | Version control and hosting |
