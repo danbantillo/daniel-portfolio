@@ -40,6 +40,7 @@ body.is-loading { overflow: hidden; }
     border-color: rgb(var(--accent) / .4);
     transform: translateY(-5px);
 }
+.project-repo-link:focus-visible { outline: 2px solid rgb(var(--accent)); outline-offset: 4px; border-radius: 2px; }
 
 /* Typing cursor */
 .typing-cursor::after {

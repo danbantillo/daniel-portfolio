@@ -341,32 +341,8 @@
                 <h2 class="font-headline-md text-headline-md text-primary">Featured Projects</h2>
                 <div class="h-[1px] bg-white/10 flex-grow max-w-xs"></div>
             </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                <!-- Project 1 -->
-                <div
-                    class="glass-card p-6 rounded-xl flex flex-col h-full col-span-1 md:col-span-2 lg:col-span-2 group">
-                    <div class="flex justify-between items-start mb-4">
-                        <span class="material-symbols-outlined text-primary-container text-4xl">task</span>
-                        <span
-                            class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[10px] rounded-full border border-primary-container/20">Completed</span>
-                    </div>
-                    <h3
-                        class="font-headline-sm text-headline-sm text-primary mb-2 group-hover:text-primary-container transition-colors">
-                        TaskFlow Sprint Monitoring</h3>
-                    <p class="font-body-md text-body-md text-on-surface-variant flex-grow mb-6">A robust group tracking
-                        application designed to streamline agile sprint monitoring. Features comprehensive task
-                        assignment, progress visualization, and team collaboration tools.</p>
-                    <div class="flex flex-wrap gap-2 mt-auto">
-                        <span
-                            class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[11px] rounded-full">Node.js</span>
-                        <span
-                            class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[11px] rounded-full">PostgreSQL</span>
-                        <span
-                            class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[11px] rounded-full">JS</span>
-                    </div>
-                </div>
-                <!-- Project 2 -->
-                <div class="glass-card p-6 rounded-xl flex flex-col h-full group">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-6">
+                <article class="glass-card p-6 rounded-xl flex flex-col h-full group md:col-span-1 lg:col-span-2">
                     <div class="flex justify-between items-start mb-4">
                         <span class="material-symbols-outlined text-primary-container text-4xl">work</span>
                         <span
@@ -378,7 +354,7 @@
                     <p class="font-body-md text-body-md text-on-surface-variant flex-grow mb-6">An object-oriented
                         desktop application built to help freelancers manage client projects, track billable hours, and
                         organize invoices efficiently.</p>
-                    <div class="flex flex-wrap gap-2 mt-auto">
+                    <div class="flex flex-wrap gap-2 mb-6">
                         <span
                             class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[11px] rounded-full">Java</span>
                         <span
@@ -386,9 +362,13 @@
                         <span
                             class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[11px] rounded-full">PostgreSQL</span>
                     </div>
-                </div>
-                <!-- Project 3 -->
-                <div class="glass-card p-6 rounded-xl flex flex-col h-full group">
+                    <a class="project-repo-link mt-auto inline-flex w-fit items-center gap-2 text-primary-container font-label-caps text-label-caps"
+                        href="https://github.com/danbantillo/Freelance-Job-Tracker" target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="View Freelance Job Tracker repository on GitHub">View Repository<span
+                            class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a>
+                </article>
+                <article class="glass-card p-6 rounded-xl flex flex-col h-full group md:col-span-1 lg:col-span-2">
                     <div class="flex justify-between items-start mb-4">
                         <span class="material-symbols-outlined text-primary-container text-4xl">hub</span>
                         <span
@@ -400,55 +380,91 @@
                     <p class="font-body-md text-body-md text-on-surface-variant flex-grow mb-6">A console-based social
                         graph demonstrating complex data structures and algorithms to model user connections and
                         interactions.</p>
-                    <div class="flex flex-wrap gap-2 mt-auto">
+                    <div class="flex flex-wrap gap-2 mb-6">
                         <span
                             class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[11px] rounded-full">C</span>
                         <span
                             class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[11px] rounded-full">DSA</span>
                     </div>
-                </div>
-                <!-- Project 4 -->
-                <div class="glass-card p-6 rounded-xl flex flex-col h-full group">
+                    <a class="project-repo-link mt-auto inline-flex w-fit items-center gap-2 text-primary-container font-label-caps text-label-caps"
+                        href="https://github.com/danbantillo/Social-Network-System" target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="View Social Network System repository on GitHub">View Repository<span
+                            class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a>
+                </article>
+                <article class="glass-card p-6 rounded-xl flex flex-col h-full group md:col-span-1 lg:col-span-2">
                     <div class="flex justify-between items-start mb-4">
-                        <span class="material-symbols-outlined text-primary-container text-4xl">database</span>
+                        <span class="material-symbols-outlined text-primary-container text-4xl"
+                            aria-hidden="true">bakery_dining</span>
                         <span
-                            class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[10px] rounded-full border border-primary-container/20">Completed</span>
+                            class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[10px] rounded-full border border-primary-container/20">Status: TBD</span>
                     </div>
                     <h3
                         class="font-headline-sm text-headline-sm text-primary mb-2 group-hover:text-primary-container transition-colors">
-                        ProfCertDB</h3>
-                    <p class="font-body-md text-body-md text-on-surface-variant flex-grow mb-6">A structured relational
-                        database designed to track and manage professional certifications, renewals, and continuing
-                        education credits.</p>
-                    <div class="flex flex-wrap gap-2 mt-auto">
-                        <span
-                            class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[11px] rounded-full">PostgreSQL</span>
-                        <span
-                            class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[11px] rounded-full">SQL</span>
-                    </div>
-                </div>
-                <!-- Project 5 -->
-                <div class="glass-card p-6 rounded-xl flex flex-col h-full group">
-                    <div class="flex justify-between items-start mb-4">
-                        <span class="material-symbols-outlined text-primary-container text-4xl">code</span>
-                        <span
-                            class="px-3 py-1 bg-primary-container/20 text-primary-container font-label-caps text-[10px] rounded-full border border-primary-container/30">In
-                            Progress</span>
-                    </div>
-                    <h3
-                        class="font-headline-sm text-headline-sm text-primary mb-2 group-hover:text-primary-container transition-colors">
-                        Personal Portfolio</h3>
-                    <p class="font-body-md text-body-md text-on-surface-variant flex-grow mb-6">The current site you are
-                        viewing. Built from scratch to showcase my journey, projects, and technical capabilities.</p>
-                    <div class="flex flex-wrap gap-2 mt-auto">
+                        Cakery-Web</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant mb-6">A simple business cake menu website for pre-ordering and scheduling orders.</p>
+                    <div class="flex flex-wrap gap-2 mb-6">
                         <span
                             class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[11px] rounded-full">HTML</span>
                         <span
-                            class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[11px] rounded-full">CSS</span>
+                            class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[11px] rounded-full">JavaScript</span>
                         <span
-                            class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[11px] rounded-full">JS</span>
+                            class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[11px] rounded-full">Tailwind CSS</span>
                     </div>
-                </div>
+                    <a class="project-repo-link mt-auto inline-flex w-fit items-center gap-2 text-primary-container font-label-caps text-label-caps"
+                        href="https://github.com/danbantillo/Cakery-web" target="_blank" rel="noopener noreferrer"
+                        aria-label="View Cakery-Web repository on GitHub">View Repository<span
+                            class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a>
+                </article>
+                <article class="glass-card p-6 rounded-xl flex flex-col h-full group md:col-span-1 lg:col-span-2 lg:col-start-2">
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="material-symbols-outlined text-primary-container text-4xl"
+                            aria-hidden="true">school</span>
+                        <span
+                            class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[10px] rounded-full border border-primary-container/20">Status: TBD</span>
+                    </div>
+                    <h3
+                        class="font-headline-sm text-headline-sm text-primary mb-2 group-hover:text-primary-container transition-colors">
+                        Project-Yearbook</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant mb-6">The first, unstable version of the Sumile National High School website, featuring student graduates only.</p>
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <span
+                            class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[11px] rounded-full">HTML</span>
+                        <span
+                            class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[11px] rounded-full">JavaScript</span>
+                        <span
+                            class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[11px] rounded-full">Tailwind CSS</span>
+                    </div>
+                    <a class="project-repo-link mt-auto inline-flex w-fit items-center gap-2 text-primary-container font-label-caps text-label-caps"
+                        href="https://github.com/danbantillo/Project-Yearbook" target="_blank" rel="noopener noreferrer"
+                        aria-label="View Project-Yearbook repository on GitHub">View Repository<span
+                            class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a>
+                </article>
+                <article class="glass-card p-6 rounded-xl flex flex-col h-full group md:col-span-2 lg:col-span-2">
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="material-symbols-outlined text-primary-container text-4xl"
+                            aria-hidden="true">school</span>
+                        <span
+                            class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[10px] rounded-full border border-primary-container/20">Status: TBD</span>
+                    </div>
+                    <h3
+                        class="font-headline-sm text-headline-sm text-primary mb-2 group-hover:text-primary-container transition-colors">
+                        Sumile-Yearbook-SY-23-24</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant mb-6">The second, unstable version of the Sumile National High School website, featuring student graduates, messengers, and other features.</p>
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <span
+                            class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[11px] rounded-full">HTML</span>
+                        <span
+                            class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[11px] rounded-full">JavaScript</span>
+                        <span
+                            class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[11px] rounded-full">Tailwind CSS</span>
+                    </div>
+                    <a class="project-repo-link mt-auto inline-flex w-fit items-center gap-2 text-primary-container font-label-caps text-label-caps"
+                        href="https://github.com/danbantillo/Sumile-Yearbook-SY-23-24" target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="View Sumile-Yearbook-SY-23-24 repository on GitHub">View Repository<span
+                            class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a>
+                </article>
             </div>
         </section>
 
@@ -582,27 +598,31 @@
                     Currently looking for new opportunities and collaborations. Whether you have a question or just want
                     to say hi, my inbox is always open.
                 </p>
+                <p class="font-body-md text-body-md text-on-surface-variant mb-8">
+                    Email: <a class="text-primary-container underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary-container"
+                        href="mailto:danbantillo06@gmail.com">danbantillo06@gmail.com</a>
+                </p>
                 <form id="contact-form" class="space-y-6 text-left">
                     <div>
                         <label class="block font-label-caps text-label-caps text-on-surface-variant mb-2"
                             for="name">Name</label>
                         <input
                             class="w-full bg-surface-container-lowest border-0 border-b border-white/20 px-0 py-2 font-body-md text-on-surface-variant focus:ring-0 focus:border-primary-container transition-colors bg-transparent"
-                            id="name" placeholder="Daniel Bantillo" type="text" />
+                            id="name" placeholder="Daniel Bantillo" type="text" required />
                     </div>
                     <div>
                         <label class="block font-label-caps text-label-caps text-on-surface-variant mb-2"
                             for="email">Email</label>
                         <input
                             class="w-full bg-surface-container-lowest border-0 border-b border-white/20 px-0 py-2 font-body-md text-on-surface-variant focus:ring-0 focus:border-primary-container transition-colors bg-transparent"
-                            id="email" placeholder="danbantillo06@gmail.com" type="email" />
+                            id="email" placeholder="danbantillo06@gmail.com" type="email" required />
                     </div>
                     <div>
                         <label class="block font-label-caps text-label-caps text-on-surface-variant mb-2"
                             for="message">Message</label>
                         <textarea
                             class="w-full bg-surface-container-lowest border-0 border-b border-white/20 px-0 py-2 font-body-md text-on-surface-variant focus:ring-0 focus:border-primary-container transition-colors bg-transparent resize-none"
-                            id="message" placeholder="Hello..." rows="4"></textarea>
+                            id="message" placeholder="Hello..." rows="4" required></textarea>
                     </div>
                     <button
                         class="w-full py-3 bg-transparent border border-primary-container text-primary-container font-label-caps text-label-caps rounded hover:bg-primary-container/10 transition-colors mt-4"
@@ -640,9 +660,9 @@
             </a>
             <div class="flex gap-6 font-label-caps text-label-caps">
                 <a class="text-on-surface-variant hover:text-primary-container transition-colors hover:opacity-80"
-                    href="https://github.com/danbantillo/daniel-portfolio.git">GitHub</a>
+                    href="https://github.com/danbantillo">GitHub</a>
                 <a class="text-on-surface-variant hover:text-primary-container transition-colors hover:opacity-80"
-                    href="https://mail.google.com/mail/u/0/#inbox">Gmail</a>
+                    href="mailto:danbantillo06@gmail.com">Gmail</a>
             </div>
             <div class="font-label-caps text-label-caps text-on-surface-variant">
                 © 2026 Daniel. All rights reserved.
