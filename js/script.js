@@ -1,37 +1,9 @@
 // ---------- Loading screen ----------
 const loader = document.getElementById('loader');
-const loaderFill = document.getElementById('loader-fill');
-const loaderText = document.getElementById('loader-text');
-let progress = 0;
-let pageLoaded = false;
-const minTime = 1800;
-const startTime = performance.now();
-window.addEventListener('load', () => { pageLoaded = true; });
-
-function updateLoader() {
-    const elapsed = performance.now() - startTime;
-    const target = pageLoaded ? 100 : 90;
-    const timeBased = Math.min(100, (elapsed / minTime) * 100);
-    progress += (Math.min(target, timeBased) - progress) * 0.12;
-    const shown = Math.round(progress);
-    loaderFill.style.width = shown + '%';
-    loaderText.textContent = 'Loading ' + shown + '%';
-    if (pageLoaded && elapsed >= minTime && progress > 99) {
-        loaderFill.style.width = '100%';
-        loaderText.textContent = 'Loading 100%';
-        finishLoading();
-    } else {
-        requestAnimationFrame(updateLoader);
-    }
-}
-
-function finishLoading() {
-    setTimeout(() => {
-        loader.classList.add('hide');
-        document.body.classList.remove('is-loading');
-        setTimeout(() => loader.remove(), 900);
-        startSite();
-    }, 250);
+function hideLoader() {
+    loader.classList.add('hide');
+    document.body.classList.remove('is-loading');
+    setTimeout(() => loader.remove(), 250);
 }
 
 // ---------- Typing animation ----------
@@ -237,10 +209,9 @@ matchMedia('(min-width: 1024px)').addEventListener('change', e => { if (e.matche
     });
 })();
 
-// ---------- Start after loader ----------
+// ---------- Start site ----------
 function startSite() {
     setTimeout(type, 600);
-    document.getElementById('hero').classList.add('is-visible');
 }
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -261,7 +232,8 @@ document.addEventListener('DOMContentLoaded', () => {
     buildMarquee();
     fadeSections.forEach(s => fadeObserver.observe(s));
     updateNav();
-    requestAnimationFrame(updateLoader);
+    hideLoader();
+    startSite();
 
     // Blueprint grid: cursor glow (hover-capable devices only)
     if (matchMedia('(hover: hover)').matches) { const grid = document.querySelector('.bg-grid'); window.addEventListener('pointermove', e => { grid.style.setProperty('--mx', e.clientX + 'px'); grid.style.setProperty('--my', e.clientY + 'px'); }, { passive: true }); }

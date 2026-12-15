@@ -1,6 +1,6 @@
-// Tailwind CDN theme config. Must load right after the Tailwind CDN script and before the page renders.
-tailwind.config = {
+module.exports = {
     darkMode: "class",
+    content: ["./index.html", "./js/**/*.js"],
     theme: {
         extend: {
             "colors": {
@@ -82,5 +82,9 @@ tailwind.config = {
                 "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }]
             }
         }
-    }
-}
+    },
+    plugins: [
+        require("@tailwindcss/forms"),
+        require("@tailwindcss/container-queries")
+    ]
+};

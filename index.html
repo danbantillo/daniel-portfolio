@@ -8,13 +8,34 @@
     <title>Daniel.dev - Portfolio</title>
     <meta name="description"
         content="Portfolio of Daniel, a BSIT student at Caraga State University aiming to become a Full-Stack Developer." />
-    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
-        rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&amp;display=swap" rel="stylesheet" />
+    <link rel="icon" href="data:," />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+    <link rel="preload" as="image" href="images/dan-600.webp"
+        imagesrcset="images/dan-480.webp 480w, images/dan-600.webp 600w"
+        imagesizes="(min-width: 768px) 300px, 240px" fetchpriority="high" />
+    <link rel="stylesheet" href="css/tailwind.css" />
     <link rel="stylesheet" href="css/style.css" />
-    <script src="js/tailwind.config.js"></script>
+    <link rel="preload"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        as="style" onload="this.onload=null;this.rel='stylesheet'" />
+    <noscript>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+            rel="stylesheet" />
+    </noscript>
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&amp;display=swap"
+        as="style" onload="this.onload=null;this.rel='stylesheet'" />
+    <noscript>
+        <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&amp;display=swap" rel="stylesheet" />
+    </noscript>
+    <link rel="preload" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/devicon.min.css"
+        as="style" onload="this.onload=null;this.rel='stylesheet'" />
+    <noscript>
+        <link href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/devicon.min.css" rel="stylesheet" />
+    </noscript>
+    <script src="js/script.js" defer></script>
 </head>
 
 <body
@@ -28,7 +49,7 @@
         <div class="loader-bar">
             <div id="loader-fill"></div>
         </div>
-        <div class="loader-text" id="loader-text">Loading 0%</div>
+        <div class="loader-text">Loading</div>
     </div>
 
     <!-- TopNavBar -->
@@ -39,23 +60,23 @@
                 Daniel.dev
             </a>
             <div class="hidden lg:flex items-center gap-5 xl:gap-7 text-[14px] xl:text-[15px]">
-                <a class="text-primary-container font-bold border-b-2 border-primary-container hover:text-primary-container transition py-1 hover:scale-105 duration-200 nav-link"
+                <a class="text-primary-container font-bold border-b-2 border-primary-container hover:text-primary-container transition-transform py-1 hover:scale-105 duration-200 nav-link"
                     data-target="hero" href="#hero">Home</a>
-                <a class="text-white/70 hover:text-primary-container transition py-1 hover:scale-105 duration-200 nav-link"
+                <a class="text-white/70 hover:text-primary-container transition-transform py-1 hover:scale-105 duration-200 nav-link"
                     data-target="about" href="#about">About</a>
-                <a class="text-white/70 hover:text-primary-container transition py-1 hover:scale-105 duration-200 nav-link"
+                <a class="text-white/70 hover:text-primary-container transition-transform py-1 hover:scale-105 duration-200 nav-link"
                     data-target="education" href="#education">Education</a>
-                <a class="text-white/70 hover:text-primary-container transition py-1 hover:scale-105 duration-200 nav-link"
+                <a class="text-white/70 hover:text-primary-container transition-transform py-1 hover:scale-105 duration-200 nav-link"
                     data-target="skills" href="#skills">Skills</a>
-                <a class="text-white/70 hover:text-primary-container transition py-1 hover:scale-105 duration-200 nav-link"
+                <a class="text-white/70 hover:text-primary-container transition-transform py-1 hover:scale-105 duration-200 nav-link"
                     data-target="projects" href="#projects">Projects</a>
-                <a class="text-white/70 hover:text-primary-container transition py-1 hover:scale-105 duration-200 nav-link"
+                <a class="text-white/70 hover:text-primary-container transition-transform py-1 hover:scale-105 duration-200 nav-link"
                     data-target="experience" href="#experience">Experience</a>
-                <a class="text-white/70 hover:text-primary-container transition py-1 hover:scale-105 duration-200 nav-link"
+                <a class="text-white/70 hover:text-primary-container transition-transform py-1 hover:scale-105 duration-200 nav-link"
                     data-target="achievements" href="#achievements">Achievements</a>
-                <a class="text-white/70 hover:text-primary-container transition py-1 hover:scale-105 duration-200 nav-link"
+                <a class="text-white/70 hover:text-primary-container transition-transform py-1 hover:scale-105 duration-200 nav-link"
                     data-target="certificates" href="#certificates">Certificates</a>
-                <a class="text-white/70 hover:text-primary-container transition py-1 hover:scale-105 duration-200 nav-link"
+                <a class="text-white/70 hover:text-primary-container transition-transform py-1 hover:scale-105 duration-200 nav-link"
                     data-target="contact" href="#contact">Contact</a>
             </div>
             <button id="menu-toggle" type="button"
@@ -74,7 +95,10 @@
                 <button id="drawer-close" type="button" class="drawer-close" aria-label="Close menu"><span
                         class="material-symbols-outlined">close</span></button>
             </div>
-            <div class="drawer-avatar"><span>D</span><img class="profile-img" src="images/dan.png" alt="" /></div>
+            <div class="drawer-avatar"><span>D</span><img class="profile-img" src="images/dan-136.webp"
+                    srcset="images/dan-136.webp 136w, images/dan-480.webp 480w, images/dan-600.webp 600w"
+                    sizes="68px" alt="" width="68"
+                    height="68" loading="lazy" decoding="async" /></div>
             <p class="drawer-name">Daniel</p>
             <p class="drawer-sub">BSIT Student · Caraga State University</p>
         </div>
@@ -111,7 +135,7 @@
     <main class="relative z-10 flex flex-col items-center">
         <!-- HERO SECTION -->
         <section
-            class="min-h-screen w-full flex flex-col justify-center items-center px-gutter pt-20 max-w-container-max-width mx-auto fade-in-section"
+            class="min-h-screen w-full flex flex-col justify-center items-center px-gutter pt-20 max-w-container-max-width mx-auto"
             id="hero">
             <div class="flex flex-col-reverse md:flex-row items-center justify-center gap-12 md:gap-16 w-full">
                 <div class="text-center md:text-left max-w-2xl">
@@ -139,11 +163,13 @@
                         </a>
                     </div>
                 </div>
-                <!-- Profile photo: save your image as images/dan.png -->
                 <div class="avatar-ring shrink-0">
                     <div class="avatar-inner">
                         <span class="avatar-fallback">D</span>
-                        <img id="profile-photo" class="profile-img" src="images/dan.png" alt="Daniel's profile photo" />
+                        <img id="profile-photo" class="profile-img" src="images/dan-600.webp"
+                            srcset="images/dan-480.webp 480w, images/dan-600.webp 600w"
+                            sizes="(min-width: 768px) 300px, 240px" alt="Daniel's profile photo" width="600"
+                            height="800" fetchpriority="high" decoding="async" />
                     </div>
                 </div>
             </div>
@@ -251,24 +277,12 @@
             <div class="marquee mb-12" aria-label="Programming languages">
                 <div class="marquee-track" id="marquee-track">
                     <div class="marquee-group" id="marquee-group">
-                        <div class="marquee-item"><img
-                                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
-                                alt="JavaScript" loading="lazy" /><span>JavaScript</span></div>
-                        <div class="marquee-item"><img
-                                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"
-                                alt="Java" loading="lazy" /><span>Java</span></div>
-                        <div class="marquee-item"><img
-                                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C"
-                                loading="lazy" /><span>C</span></div>
-                        <div class="marquee-item"><img
-                                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
-                                alt="HTML" loading="lazy" /><span>HTML</span></div>
-                        <div class="marquee-item"><img
-                                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
-                                alt="CSS" loading="lazy" /><span>CSS</span></div>
-                        <div class="marquee-item"><img
-                                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"
-                                alt="SQL" loading="lazy" /><span>SQL</span></div>
+                        <div class="marquee-item"><i class="devicon devicon-javascript-plain colored" aria-hidden="true"></i><span>JavaScript</span></div>
+                        <div class="marquee-item"><i class="devicon devicon-java-plain colored" aria-hidden="true"></i><span>Java</span></div>
+                        <div class="marquee-item"><i class="devicon devicon-c-plain colored" aria-hidden="true"></i><span>C</span></div>
+                        <div class="marquee-item"><i class="devicon devicon-html5-plain colored" aria-hidden="true"></i><span>HTML</span></div>
+                        <div class="marquee-item"><i class="devicon devicon-css3-plain colored" aria-hidden="true"></i><span>CSS</span></div>
+                        <div class="marquee-item"><i class="devicon devicon-postgresql-plain colored" aria-hidden="true"></i><span>SQL</span></div>
                     </div>
                 </div>
             </div>
@@ -280,17 +294,17 @@
                     </h3>
                     <div class="flex flex-wrap gap-3">
                         <span
-                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50 transition-colors">JavaScript</span>
+                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50">JavaScript</span>
                         <span
-                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50 transition-colors">Java</span>
+                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50">Java</span>
                         <span
-                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50 transition-colors">C</span>
+                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50">C</span>
                         <span
-                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50 transition-colors">HTML</span>
+                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50">HTML</span>
                         <span
-                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50 transition-colors">CSS</span>
+                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50">CSS</span>
                         <span
-                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50 transition-colors">SQL</span>
+                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50">SQL</span>
                     </div>
                 </div>
                 <div class="glass-card p-8 rounded-xl border-l-4 border-l-primary-container">
@@ -300,14 +314,14 @@
                     </h3>
                     <div class="flex flex-wrap gap-3">
                         <span
-                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50 transition-colors">PostgreSQL</span>
+                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50">PostgreSQL</span>
                         <span
-                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50 transition-colors">Git</span>
+                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50">Git</span>
                         <span
-                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50 transition-colors">VS
+                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50">VS
                             Code</span>
                         <span
-                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50 transition-colors">Node.js</span>
+                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50">Node.js</span>
                     </div>
                 </div>
                 <div class="glass-card p-8 rounded-xl border-l-4 border-l-primary-container md:col-span-2">
@@ -317,16 +331,16 @@
                     </h3>
                     <div class="flex flex-wrap gap-3">
                         <span
-                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50 transition-colors">Data
+                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50">Data
                             Structures &amp; Algorithms</span>
                         <span
-                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50 transition-colors">Object-Oriented
+                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50">Object-Oriented
                             Programming</span>
                         <span
-                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50 transition-colors">RESTful
+                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50">RESTful
                             APIs</span>
                         <span
-                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50 transition-colors">Database
+                            class="px-4 py-2 bg-primary-container/10 border border-primary-container/20 rounded-full font-body-md text-body-md text-primary-container hover:border-primary-container/50">Database
                             Design</span>
                     </div>
                 </div>
@@ -349,7 +363,7 @@
                             class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[10px] rounded-full border border-primary-container/20">Completed</span>
                     </div>
                     <h3
-                        class="font-headline-sm text-headline-sm text-primary mb-2 group-hover:text-primary-container transition-colors">
+                        class="font-headline-sm text-headline-sm text-primary mb-2 group-hover:text-primary-container">
                         Freelance Job Tracker</h3>
                     <p class="font-body-md text-body-md text-on-surface-variant flex-grow mb-6">An object-oriented
                         desktop application built to help freelancers manage client projects, track billable hours, and
@@ -375,7 +389,7 @@
                             class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[10px] rounded-full border border-primary-container/20">Completed</span>
                     </div>
                     <h3
-                        class="font-headline-sm text-headline-sm text-primary mb-2 group-hover:text-primary-container transition-colors">
+                        class="font-headline-sm text-headline-sm text-primary mb-2 group-hover:text-primary-container">
                         Social Network System</h3>
                     <p class="font-body-md text-body-md text-on-surface-variant flex-grow mb-6">A console-based social
                         graph demonstrating complex data structures and algorithms to model user connections and
@@ -397,10 +411,10 @@
                         <span class="material-symbols-outlined text-primary-container text-4xl"
                             aria-hidden="true">bakery_dining</span>
                         <span
-                            class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[10px] rounded-full border border-primary-container/20">Status: TBD</span>
+                            class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[10px] rounded-full border border-primary-container/20">In Progress</span>
                     </div>
                     <h3
-                        class="font-headline-sm text-headline-sm text-primary mb-2 group-hover:text-primary-container transition-colors">
+                        class="font-headline-sm text-headline-sm text-primary mb-2 group-hover:text-primary-container">
                         Cakery-Web</h3>
                     <p class="font-body-md text-body-md text-on-surface-variant mb-6">A simple business cake menu website for pre-ordering and scheduling orders.</p>
                     <div class="flex flex-wrap gap-2 mb-6">
@@ -421,10 +435,10 @@
                         <span class="material-symbols-outlined text-primary-container text-4xl"
                             aria-hidden="true">school</span>
                         <span
-                            class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[10px] rounded-full border border-primary-container/20">Status: TBD</span>
+                            class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[10px] rounded-full border border-primary-container/20">Prototype</span>
                     </div>
                     <h3
-                        class="font-headline-sm text-headline-sm text-primary mb-2 group-hover:text-primary-container transition-colors">
+                        class="font-headline-sm text-headline-sm text-primary mb-2 group-hover:text-primary-container">
                         Project-Yearbook</h3>
                     <p class="font-body-md text-body-md text-on-surface-variant mb-6">The first, unstable version of the Sumile National High School website, featuring student graduates only.</p>
                     <div class="flex flex-wrap gap-2 mb-6">
@@ -445,10 +459,10 @@
                         <span class="material-symbols-outlined text-primary-container text-4xl"
                             aria-hidden="true">school</span>
                         <span
-                            class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[10px] rounded-full border border-primary-container/20">Status: TBD</span>
+                            class="px-3 py-1 bg-primary-container/10 text-primary-container font-label-caps text-[10px] rounded-full border border-primary-container/20">In Progress</span>
                     </div>
                     <h3
-                        class="font-headline-sm text-headline-sm text-primary mb-2 group-hover:text-primary-container transition-colors">
+                        class="font-headline-sm text-headline-sm text-primary mb-2 group-hover:text-primary-container">
                         Sumile-Yearbook-SY-23-24</h3>
                     <p class="font-body-md text-body-md text-on-surface-variant mb-6">The second, unstable version of the Sumile National High School website, featuring student graduates, messengers, and other features.</p>
                     <div class="flex flex-wrap gap-2 mb-6">
@@ -555,32 +569,41 @@
                 <div class="h-[1px] bg-white/10 flex-grow max-w-xs"></div>
             </div>
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                <a href="images/HTML.jpg" data-title="HTML Certificate"
+                <a href="images/HTML-full.webp" data-title="HTML Certificate"
                     class="cert-card glass-card p-4 rounded-xl flex flex-col group cursor-zoom-in">
-                    <img class="cert-img mb-4" src="images/HTML.jpg" alt="HTML certificate" loading="lazy" />
+                    <img class="cert-img mb-4" src="images/HTML-560.webp"
+                        srcset="images/HTML-560.webp 560w, images/HTML-672.webp 672w"
+                        sizes="(min-width: 1024px) 336px, (min-width: 768px) calc(50vw - 72px), calc(100vw - 80px)"
+                        alt="HTML certificate" width="672" height="504" loading="lazy" decoding="async" />
                     <div class="flex items-center justify-between px-2 pb-2">
                         <h3
-                            class="font-headline-sm text-headline-sm text-primary group-hover:text-primary-container transition-colors">
+                            class="font-headline-sm text-headline-sm text-primary group-hover:text-primary-container">
                             HTML</h3>
                         <span class="material-symbols-outlined text-primary-container">arrow_outward</span>
                     </div>
                 </a>
-                <a href="images/CSS.png" data-title="CSS Certificate"
+                <a href="images/CSS-full.webp" data-title="CSS Certificate"
                     class="cert-card glass-card p-4 rounded-xl flex flex-col group cursor-zoom-in">
-                    <img class="cert-img mb-4" src="images/CSS.png" alt="CSS certificate" loading="lazy" />
+                    <img class="cert-img mb-4" src="images/CSS-560.webp"
+                        srcset="images/CSS-560.webp 560w, images/CSS-672.webp 672w"
+                        sizes="(min-width: 1024px) 336px, (min-width: 768px) calc(50vw - 72px), calc(100vw - 80px)"
+                        alt="CSS certificate" width="672" height="504" loading="lazy" decoding="async" />
                     <div class="flex items-center justify-between px-2 pb-2">
                         <h3
-                            class="font-headline-sm text-headline-sm text-primary group-hover:text-primary-container transition-colors">
+                            class="font-headline-sm text-headline-sm text-primary group-hover:text-primary-container">
                             CSS</h3>
                         <span class="material-symbols-outlined text-primary-container">arrow_outward</span>
                     </div>
                 </a>
-                <a href="images/JS.png" data-title="JavaScript Certificate"
+                <a href="images/JS-full.webp" data-title="JavaScript Certificate"
                     class="cert-card glass-card p-4 rounded-xl flex flex-col group cursor-zoom-in">
-                    <img class="cert-img mb-4" src="images/JS.png" alt="JavaScript certificate" loading="lazy" />
+                    <img class="cert-img mb-4" src="images/JS-560.webp"
+                        srcset="images/JS-560.webp 560w, images/JS-672.webp 672w"
+                        sizes="(min-width: 1024px) 336px, (min-width: 768px) calc(50vw - 72px), calc(100vw - 80px)"
+                        alt="JavaScript certificate" width="672" height="504" loading="lazy" decoding="async" />
                     <div class="flex items-center justify-between px-2 pb-2">
                         <h3
-                            class="font-headline-sm text-headline-sm text-primary group-hover:text-primary-container transition-colors">
+                            class="font-headline-sm text-headline-sm text-primary group-hover:text-primary-container">
                             JavaScript</h3>
                         <span class="material-symbols-outlined text-primary-container">arrow_outward</span>
                     </div>
@@ -607,25 +630,25 @@
                         <label class="block font-label-caps text-label-caps text-on-surface-variant mb-2"
                             for="name">Name</label>
                         <input
-                            class="w-full bg-surface-container-lowest border-0 border-b border-white/20 px-0 py-2 font-body-md text-on-surface-variant focus:ring-0 focus:border-primary-container transition-colors bg-transparent"
+                            class="w-full bg-surface-container-lowest border-0 border-b border-white/20 px-0 py-2 font-body-md text-on-surface-variant focus:ring-0 focus:border-primary-container bg-transparent"
                             id="name" placeholder="Daniel Bantillo" type="text" required />
                     </div>
                     <div>
                         <label class="block font-label-caps text-label-caps text-on-surface-variant mb-2"
                             for="email">Email</label>
                         <input
-                            class="w-full bg-surface-container-lowest border-0 border-b border-white/20 px-0 py-2 font-body-md text-on-surface-variant focus:ring-0 focus:border-primary-container transition-colors bg-transparent"
+                            class="w-full bg-surface-container-lowest border-0 border-b border-white/20 px-0 py-2 font-body-md text-on-surface-variant focus:ring-0 focus:border-primary-container bg-transparent"
                             id="email" placeholder="danbantillo06@gmail.com" type="email" required />
                     </div>
                     <div>
                         <label class="block font-label-caps text-label-caps text-on-surface-variant mb-2"
                             for="message">Message</label>
                         <textarea
-                            class="w-full bg-surface-container-lowest border-0 border-b border-white/20 px-0 py-2 font-body-md text-on-surface-variant focus:ring-0 focus:border-primary-container transition-colors bg-transparent resize-none"
+                            class="w-full bg-surface-container-lowest border-0 border-b border-white/20 px-0 py-2 font-body-md text-on-surface-variant focus:ring-0 focus:border-primary-container bg-transparent resize-none"
                             id="message" placeholder="Hello..." rows="4" required></textarea>
                     </div>
                     <button
-                        class="w-full py-3 bg-transparent border border-primary-container text-primary-container font-label-caps text-label-caps rounded hover:bg-primary-container/10 transition-colors mt-4"
+                        class="w-full py-3 bg-transparent border border-primary-container text-primary-container font-label-caps text-label-caps rounded hover:bg-primary-container/10 mt-4"
                         type="submit">
                         Send Message
                     </button>
@@ -643,7 +666,7 @@
         <button id="lb-next" class="lb-btn lb-ui" aria-label="Next certificate"><span
                 class="material-symbols-outlined">chevron_right</span></button>
         <figure class="lb-figure">
-            <img id="lb-img" alt="" />
+            <img id="lb-img" alt="" width="1100" height="776" loading="lazy" decoding="async" />
             <figcaption class="lb-ui text-center">
                 <div id="lb-title" class="font-headline-sm text-headline-sm text-primary"></div>
                 <div id="lb-count" class="font-label-caps text-label-caps text-on-surface-variant mt-1"></div>
@@ -659,9 +682,9 @@
                 Daniel.dev
             </a>
             <div class="flex gap-6 font-label-caps text-label-caps">
-                <a class="text-on-surface-variant hover:text-primary-container transition-colors hover:opacity-80"
+                <a class="text-on-surface-variant hover:text-primary-container hover:opacity-80 transition-opacity"
                     href="https://github.com/danbantillo">GitHub</a>
-                <a class="text-on-surface-variant hover:text-primary-container transition-colors hover:opacity-80"
+                <a class="text-on-surface-variant hover:text-primary-container hover:opacity-80 transition-opacity"
                     href="mailto:danbantillo06@gmail.com">Gmail</a>
             </div>
             <div class="font-label-caps text-label-caps text-on-surface-variant">
@@ -670,7 +693,6 @@
         </div>
     </footer>
 
-    <script src="js/script.js"></script>
 </body>
 
 </html>

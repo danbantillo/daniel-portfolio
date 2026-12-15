@@ -1,4 +1,4 @@
-/* Portfolio styles. Tailwind utility classes come from the CDN; this file holds the custom components. */
+/* Portfolio styles. Tailwind utilities are generated into tailwind.css. */
 :root { --page-bg: 10 22 40; --accent: 66 165 255; }
 
 body {
@@ -18,13 +18,14 @@ body.is-loading { overflow: hidden; }
     opacity: 0;
     transform: translateY(28px);
     visibility: hidden;
-    transition: opacity 0.8s ease-out, transform 0.8s ease-out, visibility 0.8s;
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out, visibility 0s linear 0.8s;
     will-change: opacity, transform;
 }
 .fade-in-section.is-visible {
     opacity: 1;
     transform: none;
     visibility: visible;
+    transition-delay: 0s;
 }
 
 /* Glassmorphism utilities */
@@ -33,7 +34,7 @@ body.is-loading { overflow: hidden; }
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
     border: 1px solid rgba(255, 255, 255, 0.06);
-    transition: all 0.3s ease;
+    transition: transform 0.3s ease;
 }
 .glass-card:hover {
     background: color-mix(in srgb, color-mix(in srgb, rgb(var(--page-bg)) 60%, rgb(var(--accent)) 40%) 80%, transparent);
@@ -64,7 +65,9 @@ body.is-loading { overflow: hidden; }
     position: fixed; inset: 0; z-index: 100;
     display: flex; flex-direction: column; align-items: center; justify-content: center;
     background: #06101f;
-    transition: opacity 0.8s ease, visibility 0.8s ease;
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.2s ease, visibility 0s linear 0.2s;
 }
 #loader.hide { opacity: 0; visibility: hidden; }
 .loader-logo {
@@ -73,7 +76,7 @@ body.is-loading { overflow: hidden; }
 }
 .loader-logo span { color: rgb(var(--accent)); }
 .loader-bar { width: 220px; height: 3px; background: rgba(255,255,255,0.1); border-radius: 9999px; overflow: hidden; margin-top: 24px; }
-.loader-bar > div { height: 100%; width: 0%; background: linear-gradient(90deg, rgb(var(--accent)), rgb(var(--accent) / .5)); transition: width 0.2s ease-out; }
+.loader-bar > div { height: 100%; width: 100%; background: linear-gradient(90deg, rgb(var(--accent)), rgb(var(--accent) / .5)); }
 .loader-text { margin-top: 14px; font-size: 12px; letter-spacing: 0.2em; color: #B4C2D6; text-transform: uppercase; }
 @keyframes loaderPulse { 50% { opacity: 0.55; transform: scale(0.98); } }
 
@@ -93,16 +96,16 @@ body.is-loading { overflow: hidden; }
 #lightbox {
     position: fixed; inset: 0; z-index: 90;
     display: flex; align-items: center; justify-content: center;
-    background: rgba(4, 10, 22, 0);
-    -webkit-backdrop-filter: blur(0px); backdrop-filter: blur(0px);
-    visibility: hidden;
-    transition: background 0.45s ease, backdrop-filter 0.45s ease, -webkit-backdrop-filter 0.45s ease, visibility 0s linear 0.5s;
-}
-#lightbox.open {
     background: rgba(4, 10, 22, 0.86);
     -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.45s ease, visibility 0s linear 0.45s;
+}
+#lightbox.open {
+    opacity: 1;
     visibility: visible;
-    transition: background 0.45s ease, backdrop-filter 0.45s ease, -webkit-backdrop-filter 0.45s ease, visibility 0s;
+    transition: opacity 0.45s ease, visibility 0s;
 }
 .lb-figure { max-width: min(92vw, 1100px); display: flex; flex-direction: column; align-items: center; gap: 16px; padding: 0 8px; }
 #lb-img {
@@ -116,7 +119,7 @@ body.is-loading { overflow: hidden; }
     position: absolute; display: flex; align-items: center; justify-content: center;
     width: 48px; height: 48px; border-radius: 9999px; color: #fff;
     background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.15);
-    transition: background 0.2s ease, transform 0.2s ease;
+    transition: transform 0.2s ease;
 }
 .lb-btn:hover { background: rgb(var(--accent) / .25); transform: scale(1.08); }
 #lb-close { top: 20px; right: 20px; }
@@ -159,8 +162,8 @@ body.is-loading { overflow: hidden; }
     width: 120px; flex-shrink: 0; display: flex; flex-direction: column; align-items: center; gap: 10px;
     color: #B4C2D6; font-size: 13px; letter-spacing: 0.05em;
 }
-.marquee-item img { width: 48px; height: 48px; filter: grayscale(0.4); opacity: 0.9; transition: all 0.3s ease; }
-.marquee-item:hover img { filter: none; opacity: 1; transform: scale(1.15); }
+.marquee-item .devicon { font-size: 48px; filter: grayscale(0.4); opacity: 0.9; transition: transform 0.3s ease, opacity 0.3s ease; }
+.marquee-item:hover .devicon { filter: none; opacity: 1; transform: scale(1.15); }
 @keyframes marquee-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 @media (prefers-reduced-motion: reduce) { .marquee-track { animation: none; } }
 
@@ -200,7 +203,7 @@ body.is-loading { overflow: hidden; }
 .drawer-close {
     display: flex; align-items: center; justify-content: center; width: 40px; height: 40px;
     border-radius: 9999px; color: #fff; background: rgba(255, 255, 255, 0.14);
-    transition: background 0.2s ease, transform 0.2s ease;
+    transition: transform 0.2s ease;
 }
 .drawer-close:hover { background: rgba(255, 255, 255, 0.25); transform: scale(1.06); }
 .drawer-avatar {
@@ -218,7 +221,7 @@ body.is-loading { overflow: hidden; }
 .drawer-link {
     display: flex; align-items: center; gap: 14px; padding: 11px 14px; border-radius: 9999px;
     font-size: 15px; color: #B4C2D6; border: 1px solid transparent;
-    transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    transition: opacity 0.2s ease, transform 0.2s ease;
 }
 .drawer-link .material-symbols-outlined { font-size: 22px; opacity: 0.85; }
 .drawer-link:hover { background: rgb(var(--accent) / .1); }
@@ -233,7 +236,7 @@ body.is-loading { overflow: hidden; }
 .drawer-btn {
     flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px; padding: 11px 12px;
     border-radius: 9999px; font-size: 14px; font-weight: 500; color: #fff; border: 1px solid rgb(var(--accent) / .5);
-    transition: background 0.2s ease, transform 0.2s ease;
+    transition: transform 0.2s ease;
 }
 .drawer-btn:hover { background: rgb(var(--accent) / .15); transform: translateY(-1px); }
 .drawer-btn .material-symbols-outlined { font-size: 18px; }
